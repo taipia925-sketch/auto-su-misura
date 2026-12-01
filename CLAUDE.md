@@ -4,7 +4,7 @@ Proprietario: Frencli Vora (Aulla, MS). Parla italiano. Risposte brevi, in itali
 
 ## Cos'è
 Sito/webapp (PWA) per raccogliere richieste di auto. Frencli fa da intermediario con TUTTI i concessionari (non uno solo) e guadagna in provvigione. L'utente sceglie acquisto/finanziamento/leasing/noleggio, marca, budget; riceve "proposte" scritte (mai "3 proposte"), niente telefonate non richieste.
-UI reale: pagina cobalto (#2038F0), frase "VOGLIO [NOLEGGIARE] UN'AUTO [DI QUALSIASI MARCA] E SPENDERE [250-350 € AL MESE]", pulsante giallo "Voglio le proposte →", "Gratis e senza impegno."
+UI reale (dal 01/12/2026): stile premium scuro, nero inchiostro #07091A + champagne #E2C27A, font Archivo Expanded + Inter, video reali di auto. Frase "Voglio [noleggiare] un'auto [di qualsiasi marca] e spendere [250–350 € al mese]" con le parole scelte in oro, pulsante "Ricevi le proposte", "Gratis · Senza impegno · Nessuna telefonata non richiesta".
 
 ## Stato
 - Online (GitHub Pages): https://taipia925-sketch.github.io/auto-su-misura/
@@ -18,5 +18,5 @@ UI reale: pagina cobalto (#2038F0), frase "VOGLIO [NOLEGGIARE] UN'AUTO [DI QUALS
 - Non clicca link esterni: i file vanno consegnati direttamente.
 
 ## Spot
-Ultima versione: v11 (foto fotorealistiche, voce italiana ElevenLabs "Tommy", musica sintetizzata). Sorgenti in /spot (render.py, music.py) se vengono aggiunti.
-Il finale dice "Il link è nel profilo": sostituire con l'indirizzo reale quando deciso.
+Ultima versione: "Dimmi che auto vuoi." (19,2 s, 1080x1920, riprese reali Pexels, voce ElevenLabs "Tommy", musica Mixkit "A New Life"). Progetto sorgente fuori dal repo: Desktop/hhh/spot-auto-su-misura (src/build.sh, src/make_overlays.ps1, README con storyboard e licenze). Una copia web è in media/spot.mp4.
+Il finale mostra l'indirizzo reale del sito.

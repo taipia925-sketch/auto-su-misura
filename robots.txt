@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taipia925-sketch.github.io/auto-su-misura/sitemap.xml
