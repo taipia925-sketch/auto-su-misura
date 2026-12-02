@@ -1,7 +1,7 @@
 {
  "name": "Auto su Misura",
  "short_name": "Auto su Misura",
- "description": "Dimmi che auto vuoi, ti mando le proposte.",
+ "description": "Dimmi che auto vuoi, ti mando le proposte. Gratis, per iscritto, senza impegno.",
  "lang": "it",
  "start_url": "./index.html",
  "scope": "./",

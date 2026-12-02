@@ -1,5 +1,5 @@
-const V = "asm-v3";
-const CORE = ["./", "./index.html", "./privacy.html", "./manifest.webmanifest", "./fonts/archivo-expanded-light.ttf", "./fonts/archivo-expanded-medium.ttf", "./fonts/inter-regular.ttf", "./fonts/inter-semibold.ttf"];
+const V = "asm-v4";
+const CORE = ["./", "./index.html", "./privacy.html", "./manifest.webmanifest", "./fonts/archivo-expanded-light.woff2", "./fonts/archivo-expanded-medium.woff2", "./fonts/inter-regular.woff2", "./fonts/inter-medium.woff2", "./fonts/inter-semibold.woff2"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).catch(() => {})); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {
