@@ -4,11 +4,19 @@ Proprietario: Frencli Vora (Aulla, MS). Parla italiano. Risposte brevi, in itali
 
 ## Cos'è
 Sito/webapp (PWA) per raccogliere richieste di auto. Frencli fa da intermediario con TUTTI i concessionari (non uno solo) e guadagna in provvigione. L'utente sceglie acquisto/finanziamento/leasing/noleggio, marca, budget; riceve "proposte" scritte (mai "3 proposte"), niente telefonate non richieste.
-UI reale (dal 01/12/2026; versione telefono dedicata dal 02/12/2026: video in alto, frase a 3 pulsanti, formule a fisarmonica; hero = montaggio in loop di 6 auto in movimento (media/hero-v.mp4, su PC in cornice a destra con sfondo sfocato hero-h.mp4), generato da spot-auto-su-misura/src/make_hero.sh): stile premium scuro, nero inchiostro #07091A + champagne #E2C27A, font Archivo Expanded + Inter, video reali di auto. Frase "Voglio [noleggiare] un'auto [di qualsiasi marca] e spendere [250–350 € al mese]" con le parole scelte in oro, pulsante "Ricevi le proposte", "Gratis · Senza impegno · Nessuna telefonata non richiesta".
+Il servizio è remunerato con provvigioni dei partner: dirlo in modo trasparente; non promettere prezzi, risparmi o disponibilità.
+
+## Sito (direzione "Atelier", dal 02/12/2026)
+- File: `index.html` (struttura e testi), `css/style.css`, `js/app.js` (tutta la logica + config `FORM_ENDPOINT`/`WHATSAPP`/`COMPANY` in cima), `privacy.html`, `sw.js`, `manifest.webmanifest`.
+- Identità: sezioni avorio #F3EFE7 alternate a nero inchiostro #07091A, champagne #E2C27A (su chiaro bronzo #87672B), font locali Archivo Expanded + Inter + Instrument Serif corsivo; segno grafico = metro da sarto (`.tape`, stepper del modulo). Angoli netti, niente gradienti dorati.
+- Percorso: hero (video `media/hero-v.mp4` + configuratore formula/marca/budget) → problema (da solo vs con noi) → le auto (esploratore selezionabile, video `media/c-*.mp4`, aggiunge "tipo di auto" alla richiesta) → 4 formule (fisarmonica accessibile sotto 1200 px, 4 colonne sopra) → come funziona → perché noi + "Come guadagniamo" → il film (spot) → FAQ → chiusura.
+- Un unico stato della richiesta (S) aggiorna hero, esploratore, formule, riepilogo fisso in basso (dock) e modulo. Nessuna scelta riporta in cima alla pagina.
+- Modulo: percorso guidato in 4 passi (L'auto, Dettagli, Contatto, Riepilogo). Senza FORM_ENDPOINT mostra "Anteprima completata: la richiesta non è stata inviata".
+- `privacy.html` è una BOZZA: i segnaposto [..] sono evidenziati e vanno completati dal titolare.
 
 ## Stato
 - Online (GitHub Pages): https://taipia925-sketch.github.io/auto-su-misura/
-- VERSIONE DI PROVA: `FORM_ENDPOINT`, `WHATSAPP`, `COMPANY` in `index.html` restano vuoti. NON implementare invio di email o messaggi finché Frencli non lo chiede.
+- VERSIONE DI PROVA: `FORM_ENDPOINT`, `WHATSAPP`, `COMPANY` in `js/app.js` restano vuoti. NON implementare invio di email o messaggi finché Frencli non lo chiede.
 - Aggiornamento automatico: `sw.js` (network-first) + ricarico al cambio di service worker. Mantenerlo.
 
 ## Preferenze di Frencli

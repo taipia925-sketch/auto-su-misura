@@ -1,5 +1,8 @@
-const V = "asm-v4";
-const CORE = ["./", "./index.html", "./privacy.html", "./manifest.webmanifest", "./fonts/archivo-expanded-light.woff2", "./fonts/archivo-expanded-medium.woff2", "./fonts/inter-regular.woff2", "./fonts/inter-medium.woff2", "./fonts/inter-semibold.woff2"];
+// Service worker: pagina e risorse sempre aggiornate dalla rete (network-first), copia locale per l'uso offline.
+const V = "asm-v5";
+const CORE = ["./", "./index.html", "./privacy.html", "./manifest.webmanifest", "./css/style.css", "./js/app.js",
+  "./fonts/archivo-expanded-light.woff2", "./fonts/archivo-expanded-medium.woff2", "./fonts/inter-regular.woff2", "./fonts/inter-medium.woff2", "./fonts/inter-semibold.woff2",
+  "./fonts/instrument-serif.woff2", "./fonts/instrument-serif-italic.woff2", "./icons/icon-192.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).catch(() => {})); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

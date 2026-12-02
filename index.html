@@ -3,921 +3,378 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Auto su Misura – Dimmi che auto vuoi, ti mando le proposte</title>
-<meta name="description" content="Acquisto, finanziamento, leasing o noleggio a lungo termine. Dimmi che auto vuoi, la marca e quanto vuoi spendere: ricevi proposte scritte, gratis e senza telefonate che non hai chiesto.">
+<title>Auto su Misura – L'auto che vuoi, cercata su misura</title>
+<meta name="description" content="Acquisto, finanziamento, leasing o noleggio a lungo termine. Descrivi l'auto che cerchi: cerchiamo tra più concessionari e partner e ti mandiamo le proposte per iscritto. Gratis, senza impegno, nessuna telefonata non richiesta.">
 <meta name="theme-color" content="#07091A">
 <link rel="canonical" href="https://taipia925-sketch.github.io/auto-su-misura/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
-<meta property="og:title" content="Auto su Misura – Dimmi che auto vuoi">
-<meta property="og:description" content="Una sola richiesta. Più proposte. Gratis, per iscritto, senza impegno.">
+<meta property="og:site_name" content="Auto su Misura">
+<meta property="og:title" content="Auto su Misura – L'auto che vuoi, cercata su misura">
+<meta property="og:description" content="Una sola richiesta, più proposte scritte. Gratis, senza impegno, nessuna telefonata non richiesta.">
 <meta property="og:url" content="https://taipia925-sketch.github.io/auto-su-misura/">
 <meta property="og:image" content="https://taipia925-sketch.github.io/auto-su-misura/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%23E2C27A%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%2307091A%27/%3E%3C/svg%3E">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%2307091A%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27 fill=%27%23E2C27A%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%273.6%27 fill=%27%2307091A%27/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo-expanded-light.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="media/hero-v.jpg" as="image" media="(max-width:759px)">
-<link rel="preload" href="media/hero-h.jpg" as="image" media="(min-width:760px)">
+<link rel="preload" href="fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/hero-v.jpg" as="image">
+<link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"Auto su Misura","url":"https://taipia925-sketch.github.io/auto-su-misura/","logo":"https://taipia925-sketch.github.io/auto-su-misura/icons/icon-512.png","description":"Servizio di intermediazione automobilistica: raccoglie la richiesta del cliente e gli invia proposte scritte di concessionari e partner commerciali."},
+{"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Quanto costa il servizio?","acceptedAnswer":{"@type":"Answer","text":"Per te niente. Richiedere le proposte è gratuito e non ti impegna ad acquistare o firmare nulla."}},
-{"@type":"Question","name":"Devo parlare con qualcuno al telefono?","acceptedAnswer":{"@type":"Answer","text":"No. Le proposte arrivano scritte, per email o su WhatsApp. Ti chiamiamo solo se lo chiedi tu."}},
-{"@type":"Question","name":"Non so se comprare o noleggiare. Cosa faccio?","acceptedAnswer":{"@type":"Answer","text":"Guarda i quattro modi e scegli quello che ti somiglia di più: è solo un punto di partenza. Se hai dubbi, scrivilo nelle note."}},
-{"@type":"Question","name":"Lavorate per un solo concessionario?","acceptedAnswer":{"@type":"Answer","text":"No. Non siamo un concessionario: cerchiamo le proposte tra più concessionari e marche, in base a quello che ci chiedi."}},
-{"@type":"Question","name":"Posso dare in permuta la mia auto?","acceptedAnswer":{"@type":"Answer","text":"Sì: scrivilo nei dettagli della richiesta, nelle note. Ne teniamo conto quando prepariamo le proposte."}},
-{"@type":"Question","name":"Ho la partita IVA. Cambia qualcosa?","acceptedAnswer":{"@type":"Answer","text":"Può cambiare: per aziende e professionisti alcune formule hanno regole e vantaggi diversi. Lo indichi quando lasci i contatti e ne teniamo conto."}},
-{"@type":"Question","name":"Cosa fate con i miei dati?","acceptedAnswer":{"@type":"Answer","text":"Li usiamo solo per prepararti le proposte che hai chiesto. Tutti i dettagli sono nell'informativa privacy."}}
-]}
+{"@type":"Question","name":"Se è gratis, come guadagnate?","acceptedAnswer":{"@type":"Answer","text":"Siamo remunerati dai concessionari e dai partner commerciali attraverso provvigioni. Per questo il servizio è gratuito per chi chiede le proposte."}},
+{"@type":"Question","name":"Mi chiamerete al telefono?","acceptedAnswer":{"@type":"Answer","text":"No, a meno che non sia tu a chiederlo. Scegli tu se ricevere le proposte per email o su WhatsApp."}},
+{"@type":"Question","name":"Siete un concessionario?","acceptedAnswer":{"@type":"Answer","text":"No. Siamo un servizio di intermediazione: cerchiamo le proposte tra più concessionari e partner commerciali, in base a quello che chiedi."}},
+{"@type":"Question","name":"Non so quale formula scegliere. Cosa faccio?","acceptedAnswer":{"@type":"Answer","text":"Scegli quella che ti somiglia di più: è solo un punto di partenza e puoi cambiarla quando vuoi. Se hai dubbi, scrivilo nelle note."}},
+{"@type":"Question","name":"Ho la Partita IVA. Cambia qualcosa?","acceptedAnswer":{"@type":"Answer","text":"Può cambiare: per aziende e professionisti alcune formule hanno regole e vantaggi diversi. Lo indichi nella richiesta e ne teniamo conto."}},
+{"@type":"Question","name":"Posso dare in permuta la mia auto?","acceptedAnswer":{"@type":"Answer","text":"Sì. Lo indichi nei dettagli della richiesta e ne teniamo conto quando prepariamo le proposte."}},
+{"@type":"Question","name":"Cosa fate con i miei dati?","acceptedAnswer":{"@type":"Answer","text":"Li usiamo solo per prepararti le proposte che hai chiesto. I dettagli sono nell'informativa privacy."}}
+]}]}
 </script>
-<style>
-@font-face{font-family:"Archivo X";font-weight:300;font-display:swap;src:url(fonts/archivo-expanded-light.woff2) format("woff2")}
-@font-face{font-family:"Archivo X";font-weight:500;font-display:swap;src:url(fonts/archivo-expanded-medium.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(fonts/inter-regular.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(fonts/inter-medium.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(fonts/inter-semibold.woff2) format("woff2")}
-
-:root{
-  --ink:#07091A; --ink-2:#0D1126; --ink-3:#141933; --line:rgba(244,241,234,.12); --line-2:rgba(244,241,234,.22);
-  --paper:#F4F1EA; --mute:#B3B0A7; --mute-2:#8E8B84;
-  --champ:#E2C27A; --champ-2:#F0D79F; --champ-d:#B8964F;
-  --gold:linear-gradient(135deg,#F3DDA8 0%,#E2C27A 45%,#C9A45C 100%);
-  --display:"Archivo X","Archivo","Helvetica Neue",Arial,sans-serif;
-  --text:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
-  --gut:clamp(20px,5vw,72px);
-  --ease:cubic-bezier(.2,.7,.1,1);
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--ink);color:var(--paper);font:400 1rem/1.6 var(--text);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;font-feature-settings:"cv11","ss01";overflow-x:hidden}
-/* grana cinematografica appena percettibile */
-body::after{content:"";position:fixed;inset:-50%;z-index:100;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-/* barra di avanzamento della lettura */
-.progress{position:fixed;left:0;top:0;right:0;height:2px;z-index:60;background:var(--gold);transform-origin:left;transform:scaleX(0);pointer-events:none}
-::selection{background:var(--champ);color:var(--ink)}
-a{color:inherit}
-button{font:inherit;color:inherit}
-img,video{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--champ);outline-offset:4px;border-radius:4px}
-.skip{position:absolute;left:16px;top:-80px;z-index:200;background:var(--champ);color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:600;text-decoration:none}
-.skip:focus{top:16px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.wrap{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
-.eyebrow{display:flex;align-items:center;gap:14px;font:500 .72rem/1 var(--display);letter-spacing:.32em;text-transform:uppercase;color:var(--champ)}
-.eyebrow::before{content:"";width:36px;height:1px;background:currentColor}
-.h-xl{font:300 clamp(2.4rem,6.4vw,6rem)/1.02 var(--display);letter-spacing:.02em;text-transform:uppercase;margin:0}
-.h-l{font:300 clamp(2rem,4.4vw,4rem)/1.05 var(--display);letter-spacing:.02em;text-transform:uppercase;margin:0}
-.h-l em,.h-xl em{font-style:normal;color:var(--champ)}
-.lead{color:var(--mute);font-size:clamp(1rem,1.25vw,1.15rem);max-width:46ch;margin:0}
-
-/* bottoni */
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:58px;padding:0 30px;border-radius:999px;border:0;background:var(--gold);color:var(--ink);font:600 1rem var(--text);letter-spacing:.01em;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .3s var(--ease),box-shadow .3s var(--ease);box-shadow:0 10px 40px -12px rgba(226,194,122,.55),inset 0 1px 0 rgba(255,255,255,.35)}
-.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 16px 44px -12px rgba(226,194,122,.7),inset 0 1px 0 rgba(255,255,255,.35)}
-.btn:hover::after{transform:translateX(120%)}
-.btn:active{transform:translateY(0) scale(.98)}
-.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
-.btn:hover svg{transform:translateX(4px)}
-.btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1px var(--line-2)}
-.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--champ);color:var(--champ)}
-
-/* ================= NAV ================= */
-.nav{position:fixed;inset:0 0 auto;z-index:40;padding-top:env(safe-area-inset-top);transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
-.nav.solid{background:rgba(7,9,26,.72);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border-color:var(--line)}
-.nav-in{display:flex;align-items:center;gap:28px;height:78px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:500 .82rem var(--display);letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
-.logo i{width:22px;height:22px;border-radius:50%;background:var(--champ);display:grid;place-items:center;flex:none}
-.logo i::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink)}
-.links{display:none;gap:30px;margin-left:auto}
-.links a{text-decoration:none;font-size:.88rem;color:var(--mute);transition:color .2s;position:relative}
-.links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--champ);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
-.links a:hover,.links a.on{color:var(--paper)}.links a:hover::after,.links a.on::after{transform:none}
-.nav .btn{margin-left:auto;min-height:44px;padding:0 20px;font-size:.88rem;box-shadow:none}
-.links+.btn{margin-left:0}
-@media(min-width:1000px){.links{display:flex}}
-@media(max-width:999px){.links+.btn{margin-left:auto}}
-@media(max-width:440px){.logo span{display:none}}
-
-/* ================= HERO ================= */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;overflow:hidden}
-.hero .bg{position:absolute;inset:0;z-index:-2}
-.hero video{width:100%;height:100%;object-fit:cover}
-.hero .v-h{object-position:right center}
-.hero .v-h{display:none}
-@media(min-width:760px){.hero .v-h{display:block}.hero .v-v{display:none}}
-.hero-frame{display:none}
-@media(min-width:760px){
-  .hero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,80px);align-items:center}
-  .hero-frame{display:block;width:clamp(210px,25vw,390px);aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--ink-2);box-shadow:0 0 0 1px rgba(226,194,122,.35),0 50px 90px -30px rgba(0,0,0,.85);animation:up 1.2s .3s var(--ease) backwards}
-  .hero-frame video{width:100%;height:100%;object-fit:cover}
-  .say{font-size:clamp(1.9rem,4.3vw,4.8rem)}
-}
-.hero .shade{position:absolute;inset:0;z-index:-1;background:
-  linear-gradient(180deg,rgba(7,9,26,.55) 0%,rgba(7,9,26,0) 22%,rgba(7,9,26,0) 40%,rgba(7,9,26,.88) 78%,var(--ink) 100%),
-  linear-gradient(90deg,rgba(7,9,26,.75) 0%,rgba(7,9,26,.2) 55%,rgba(7,9,26,0) 100%)}
-.hero-in{padding-top:120px;padding-bottom:clamp(36px,6vh,72px)}
-.hero .eyebrow{margin-bottom:28px}
-.say{font:300 clamp(2rem,5.4vw,5.2rem)/1.14 var(--display);letter-spacing:.01em;margin:0;max-width:15em}
-.say .t{color:var(--paper)}
-.ch{appearance:none;border:0;background:none;padding:0 .02em;margin:0;font:inherit;letter-spacing:inherit;font-variant-numeric:lining-nums tabular-nums;color:var(--champ);cursor:pointer;position:relative;white-space:nowrap;display:inline-flex;align-items:baseline;gap:.18em;line-height:inherit;transition:color .25s}
-.ch::before{content:"";position:absolute;left:0;right:0;bottom:.04em;height:max(1px,.035em);background:currentColor;opacity:.55;transform-origin:left;transition:opacity .25s,transform .5s var(--ease)}
-.ch svg{width:.38em;height:.38em;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease);align-self:center}
-.ch:hover{color:var(--champ-2)}.ch:hover::before{opacity:1}
-.ch[aria-expanded=true] svg{transform:rotate(180deg)}
-.ch.swap{animation:swap .6s var(--ease)}
-@keyframes swap{0%{opacity:0;transform:translateY(.25em)}100%{opacity:1;transform:none}}
-.hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;margin-top:42px}
-.promise{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0;color:var(--mute);font-size:.9rem}
-.promise li{display:flex;align-items:center;gap:9px}
-.promise li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--champ)}
-.hint{margin-top:22px;font-size:.82rem;color:var(--mute-2);letter-spacing:.02em}
-.steps-bar{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:clamp(40px,7vh,80px)}
-.steps-bar div{padding:20px 18px 0 0;font-size:.85rem;color:var(--mute)}
-.steps-bar b{display:block;font:500 .7rem var(--display);letter-spacing:.3em;color:var(--champ);margin-bottom:6px}
-@media(max-width:640px){.steps-bar{grid-template-columns:1fr;gap:0}.steps-bar div{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}.steps-bar b{margin:0}}
-.reveal-hero>*{animation:up 1.1s var(--ease) backwards}
-.reveal-hero>*:nth-child(2){animation-delay:.12s}.reveal-hero>*:nth-child(3){animation-delay:.24s}.reveal-hero>*:nth-child(4){animation-delay:.36s}.reveal-hero>*:nth-child(5){animation-delay:.48s}
-@keyframes up{from{opacity:0;transform:translateY(28px)}}
-
-/* ================= SEZIONI ================= */
-section{position:relative}
-.sec{padding:clamp(90px,14vh,170px) 0}
-.sec-head{display:grid;gap:26px;margin-bottom:clamp(40px,7vh,80px)}
-@media(min-width:960px){.sec-head{grid-template-columns:1.2fr .8fr;align-items:end}}
-.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
-.js .rv.in{opacity:1;transform:none}
-
-/* galleria */
-.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gut) 18px;margin:0 calc(-1*var(--gut));scrollbar-width:none}
-.gal::-webkit-scrollbar{display:none}
-@media(min-width:1100px){.gal{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible;padding:0;margin:0}}
-.card{position:relative;aspect-ratio:9/16;border-radius:6px;overflow:hidden;scroll-snap-align:start;background:var(--ink-2);isolation:isolate}
-.card video,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .6s}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,26,0) 45%,rgba(7,9,26,.85) 100%);z-index:1}
-.card:hover video{transform:scale(1.04)}
-.card .cap{position:absolute;left:20px;right:20px;bottom:22px;z-index:2}
-.card .n{font:500 .68rem var(--display);letter-spacing:.3em;color:var(--champ)}
-.card .n::after{content:"";display:block;width:28px;height:1px;background:var(--champ);margin:10px 0 12px}
-.card h3{margin:0;font:500 1.2rem var(--display);letter-spacing:.18em;text-transform:uppercase}
-.card p{margin:6px 0 0;color:var(--mute);font-size:.85rem}
-
-/* formule */
-.ways{border-top:1px solid var(--line)}
-.way{display:grid;grid-template-columns:1fr;gap:10px 40px;padding:34px 0;border-bottom:1px solid var(--line);position:relative;transition:background .4s}
-@media(min-width:900px){.way{grid-template-columns:90px 1.1fr 1.3fr auto;align-items:center;padding:40px 0}}
-.way .no{font:500 .72rem var(--display);letter-spacing:.3em;color:var(--champ)}
-.way h3{margin:0;font:300 clamp(1.6rem,3vw,2.6rem)/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;transition:color .3s}
-.way p{margin:0;color:var(--mute);max-width:52ch}
-.way p small{display:block;color:var(--mute-2);margin-top:6px;font-size:.85rem}
-.way .pick{justify-self:start;display:inline-flex;align-items:center;gap:10px;background:none;border:0;padding:10px 0;cursor:pointer;font:600 .9rem var(--text);color:var(--paper)}
-.way .pick span{border-bottom:1px solid var(--line-2);padding-bottom:3px;transition:border-color .3s,color .3s}
-.way .pick svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
-.way:hover h3{color:var(--champ)}
-.way .pick:hover span{border-color:var(--champ);color:var(--champ)}.way .pick:hover svg{transform:translateX(4px);color:var(--champ)}
-
-/* come funziona */
-.how{display:grid;gap:clamp(40px,6vw,90px)}
-@media(min-width:960px){.how{grid-template-columns:.9fr 1.1fr;align-items:start}}
-.how .media{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--ink-2)}
-@media(min-width:960px){.how .media{position:sticky;top:110px;aspect-ratio:3/4}}
-.how .media video{width:100%;height:100%;object-fit:cover}
-.how .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(7,9,26,.6))}
-.how ol{list-style:none;margin:0;padding:0;counter-reset:s}
-.how li{counter-increment:s;padding:40px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:70px 1fr;gap:6px 20px}
-.how li:last-child{border-bottom:1px solid var(--line)}
-.how li::before{content:"0" counter(s);font:300 2.2rem/1 var(--display);color:var(--champ);grid-row:span 2}
-.how h3{margin:0;font:300 clamp(1.4rem,2.4vw,2rem)/1.15 var(--display);text-transform:uppercase;letter-spacing:.03em}
-.how li p{margin:0;color:var(--mute);max-width:44ch}
-
-/* perché noi: confronto */
-.vs{display:grid;gap:16px}
-@media(min-width:860px){.vs{grid-template-columns:1fr 1fr;gap:22px}}
-.vs .col{border-radius:14px;padding:clamp(26px,3vw,40px);background:rgba(244,241,234,.025);box-shadow:inset 0 0 0 1px var(--line)}
-.vs .col.us{background:linear-gradient(160deg,rgba(226,194,122,.10),rgba(226,194,122,.02) 60%);box-shadow:inset 0 0 0 1px rgba(226,194,122,.45),0 40px 80px -40px rgba(226,194,122,.25)}
-.vs h3{margin:0 0 22px;font:500 .72rem var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
-.vs .us h3{color:var(--champ)}
-.vs ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-.vs li{display:flex;gap:14px;align-items:flex-start;font-size:1.02rem;line-height:1.45}
-.vs li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background-position:center;background-repeat:no-repeat;background-size:12px}
-.vs .them li{color:var(--mute)}
-.vs .them li::before{box-shadow:inset 0 0 0 1px var(--line-2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238E8B84' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E")}
-.vs .us li::before{background-color:var(--champ);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2307091A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
-.vs-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
-.vs-cta small{color:var(--mute-2);font-size:.85rem}
-
-/* spot */
-.spot{background:linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 100%)}
-.spot-g{display:grid;gap:clamp(40px,6vw,100px);align-items:center}
-@media(min-width:960px){.spot-g{grid-template-columns:1fr 420px}}
-.phone{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 60px 120px -40px rgba(0,0,0,.8),0 0 0 1px var(--line)}
-.phone video{width:100%;height:100%;object-fit:cover}
-.snd{position:absolute;right:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:rgba(7,9,26,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--paper);font:600 .8rem var(--text);cursor:pointer}
-.snd svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.big3{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
-.big3 li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.big3 b{font:300 clamp(1.2rem,2vw,1.6rem) var(--display);text-transform:uppercase;letter-spacing:.04em}
-.big3 span{color:var(--mute);font-size:.9rem;text-align:right}
-
-/* FAQ */
-.faq-g{display:grid;gap:40px}
-@media(min-width:960px){.faq-g{grid-template-columns:.8fr 1.2fr;gap:100px}}
-details{border-bottom:1px solid var(--line)}
-.qa{border-top:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:28px 56px 28px 0;position:relative;font:300 clamp(1.05rem,1.6vw,1.35rem)/1.3 var(--display);letter-spacing:.02em;transition:color .25s}
-summary::-webkit-details-marker{display:none}
-summary:hover{color:var(--champ)}
-summary::before,summary::after{content:"";position:absolute;right:8px;top:50%;width:18px;height:1px;background:var(--champ);transition:transform .4s var(--ease)}
-summary::after{transform:rotate(90deg)}
-details[open] summary::after{transform:rotate(0)}
-details .a{padding:0 0 28px;color:var(--mute);max-width:60ch;margin:0}
-details a{color:var(--champ)}
-
-/* CTA finale */
-.last{position:relative;min-height:90vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;isolation:isolate}
-.last video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.last::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 60% at 50% 50%,rgba(7,9,26,.45),rgba(7,9,26,.85)),linear-gradient(180deg,var(--ink),transparent 20%,transparent 80%,var(--ink))}
-.last .h-xl{margin:24px 0 18px}
-.last .lead{margin:0 auto 40px;color:#CFCBC1}
-.last .eyebrow{justify-content:center}
-.last .eyebrow::after{content:"";width:36px;height:1px;background:currentColor}
-
-footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-area-inset-bottom));color:var(--mute);font-size:.85rem}
-@media(min-width:900px){footer{padding-bottom:56px}}
-.fg{display:grid;gap:30px}
-@media(min-width:900px){.fg{grid-template-columns:1.5fr 1fr 1fr}}
-footer h4{margin:0 0 12px;font:500 .68rem var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--paper)}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer a{text-decoration:none}footer a:hover{color:var(--champ)}
-.legal{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:grid;gap:6px;color:var(--mute-2);font-size:.8rem}
-
-/* barra fissa mobile */
-.stick{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;transform:translateY(150%);transition:transform .5s var(--ease)}
-.stick.show{transform:none}
-.stick .btn{width:100%;min-height:52px;box-shadow:0 10px 30px -8px rgba(0,0,0,.6)}
-.stick::before{content:"";position:absolute;left:-16px;right:-16px;bottom:-30px;height:110px;background:linear-gradient(180deg,rgba(7,9,26,0),rgba(7,9,26,.85));z-index:-1;pointer-events:none}
-@media(min-width:900px){.stick{display:none}}
-
-/* ================= MENU DI SCELTA ================= */
-.pk[hidden]{display:none}
-.pk{position:fixed;inset:0;z-index:60}
-.pk-bg{position:absolute;inset:0;background:rgba(3,4,12,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.pk-box{position:absolute;left:0;right:0;bottom:0;background:var(--ink-3);border:1px solid var(--line);border-radius:18px 18px 0 0;max-height:80vh;max-height:80dvh;display:flex;flex-direction:column;animation:sheet .45s var(--ease);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -30px 80px rgba(0,0,0,.5)}
-@keyframes sheet{from{transform:translateY(40px);opacity:0}}
-.pk-h{display:flex;align-items:center;justify-content:space-between;padding:22px 22px 12px}
-.pk-h b{font:500 .72rem var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--champ)}
-.x{width:42px;height:42px;border-radius:50%;border:0;background:rgba(244,241,234,.06);display:grid;place-items:center;cursor:pointer;color:var(--paper);transition:background .2s}
-.x:hover{background:rgba(244,241,234,.14)}
-.x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
-.pk-l{overflow:auto;padding:4px 10px 18px;overscroll-behavior:contain}
-.opt{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;text-align:left;padding:14px 14px;border:0;border-radius:10px;background:transparent;cursor:pointer;min-height:54px;transition:background .15s}
-.opt:hover,.opt:focus-visible{background:rgba(244,241,234,.06);outline:none}
-.opt .m{display:block;font-size:1rem}
-.opt .s{display:block;font-size:.82rem;color:var(--mute);margin-top:2px}
-.opt .ck{flex:none;width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line-2)}
-.opt[aria-selected=true] .m{color:var(--champ)}
-.opt[aria-selected=true] .ck{background:var(--champ);box-shadow:inset 0 0 0 5px var(--ink-3)}
-.opt.lk{margin-top:6px;border-top:1px solid var(--line);border-radius:0;color:var(--mute)}
-.opt.lk .ck{display:none}
-.pk-l.g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:4px 14px 20px}
-.pk-l.g .opt{justify-content:center;text-align:center;min-height:50px;box-shadow:inset 0 0 0 1px var(--line);padding:8px 6px}
-.pk-l.g .opt .m{font-size:.9rem}
-.pk-l.g .opt[aria-selected=true]{box-shadow:inset 0 0 0 1px var(--champ)}
-.pk-l.g .ck{display:none}
-.pk-l.g .wide{grid-column:1/-1}
-@media(min-width:760px){.pk-bg{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}.pk-box{right:auto;bottom:auto;border-radius:12px;animation:pop .25s var(--ease);padding-bottom:0}}
-@keyframes pop{from{opacity:0;transform:translateY(-8px)}}
-
-/* ================= PANNELLO RICHIESTA ================= */
-dialog{border:0;padding:0;margin:auto 0 0;width:100%;max-width:none;max-height:94vh;max-height:94dvh;background:var(--ink-2);color:var(--paper);border-radius:18px 18px 0 0;overflow:auto;overscroll-behavior:contain;box-shadow:0 0 0 1px var(--line)}
-dialog::backdrop{background:rgba(3,4,12,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-dialog[open]{animation:sheet .5s var(--ease)}
-@media(min-width:760px){
-  dialog{margin:0 0 0 auto;height:100vh;height:100dvh;max-height:none;width:min(560px,100%);border-radius:0}
-  dialog[open]{animation:drawer .55s var(--ease)}
-}
-@keyframes drawer{from{transform:translateX(60px);opacity:0}}
-.dl-h{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:20px 28px;background:rgba(13,17,38,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.dl-h .eyebrow{font-size:.66rem}
-.dl-b{padding:30px 28px 40px}
-.dl-b h2{font:300 clamp(1.6rem,4vw,2.2rem)/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;margin:0 0 18px}
-.recap{padding:16px 18px;border-left:2px solid var(--champ);background:rgba(226,194,122,.06);color:#D8D4CA;font-size:.95rem;margin:0 0 30px}
-.recap b{color:var(--champ);font-weight:600}
-.fld{margin-bottom:22px}
-.lbl,.fld>label{display:block;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
-fieldset{border:0;margin:0 0 22px;padding:0;min-width:0}
-.inp{width:100%;min-height:54px;padding:0 2px;border:0;border-bottom:1px solid var(--line-2);border-radius:0;background:transparent;color:var(--paper);font:400 1.05rem var(--text);transition:border-color .25s}
-textarea.inp{padding:12px 2px;min-height:90px;resize:vertical}
-.inp:focus{outline:none;border-color:var(--champ)}
-.inp::placeholder{color:var(--mute-2)}
-.inp[aria-invalid=true]{border-color:#E56B5B}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.seg input,.chips input{position:absolute;opacity:0;pointer-events:none}
-.seg label{display:flex;align-items:center;justify-content:center;min-height:50px;padding:6px 10px;text-align:center;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line-2);cursor:pointer;font-size:.92rem;transition:box-shadow .2s,background .2s,color .2s}
-.seg label:hover{box-shadow:inset 0 0 0 1px var(--champ)}
-.seg input:checked+label{background:var(--champ);color:var(--ink);box-shadow:none;font-weight:600}
-.seg input:focus-visible+label,.chips input:focus-visible+label{outline:2px solid var(--champ);outline-offset:3px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{padding:9px 15px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);font-size:.85rem;cursor:pointer;color:#D8D4CA;transition:box-shadow .2s,color .2s}
-.chips label:hover{box-shadow:inset 0 0 0 1px var(--line-2)}
-.chips input:checked+label{box-shadow:inset 0 0 0 1px var(--champ);color:var(--champ)}
-.more{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:6px 0 26px}
-.more summary{font:600 .78rem var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:20px 40px 20px 0}
-.more summary::before,.more summary::after{width:14px}
-.more>div{padding:4px 0 10px}
-.note{font-size:.82rem;color:var(--mute-2);margin:8px 0 0}
-.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
-.chk{display:flex;gap:14px;align-items:flex-start;font-size:.85rem;color:var(--mute);margin:8px 0 20px;cursor:pointer}
-.chk input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--champ)}
-.chk a{color:var(--paper)}
-.err{color:#F08A7B;font-size:.9rem;margin:0 0 14px;min-height:1.2em}
-.send{width:100%}
-.reassure{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;margin:14px 0 0;padding:0;list-style:none;font-size:.78rem;color:var(--mute)}
-.reassure li{display:flex;align-items:center;gap:7px}
-.reassure li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--champ)}
-.recap .lnk{font-size:.85rem;color:var(--champ);margin-left:6px;white-space:nowrap}
-.send:disabled{opacity:.6;cursor:wait}
-.ok{padding:60px 28px 40px}
-.ok .tick{width:64px;height:64px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--champ);display:grid;place-items:center;margin-bottom:28px}
-.ok .tick svg{width:28px;height:28px;fill:none;stroke:var(--champ);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30;animation:draw .7s .2s var(--ease) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.ok h2{font:300 2.2rem/1.1 var(--display);text-transform:uppercase;margin:0 0 14px}
-.ok p{color:var(--mute);margin:0 0 14px}
-.wa{display:inline-block;color:var(--champ);margin:4px 0 18px}
-.demo{border:1px solid rgba(226,194,122,.4);background:rgba(226,194,122,.06);border-radius:8px;padding:12px 14px;font-size:.85rem;color:#E9DDBF;margin:8px 0 22px}
-.lnk{background:none;border:0;padding:0;color:var(--paper);text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-size:.95rem}
-html.lock{overflow:hidden}
-[hidden]{display:none!important}
-
-/* ================= TELEFONO: layout dedicato ================= */
-.gal-bar{display:none}
-@media(max-width:759px){
-  :root{--gut:20px}
-  .sec{padding:76px 0}
-  .lead{color:#BDB9AF;font-size:1rem}
-  .h-l{font-size:clamp(1.9rem,9vw,2.6rem)}
-  /* nav: marchio leggibile, il pulsante lo porta la barra fissa */
-  .nav-in{height:64px}
-  .nav .btn{display:none}
-  .logo{font-size:.7rem;letter-spacing:.24em}
-  .logo span{display:inline}
-  /* hero: auto visibile in alto, configuratore sotto */
-  .hero{display:block;min-height:0;padding-bottom:28px}
-  .hero .bg{position:relative;inset:auto;height:58svh;min-height:380px;z-index:0}
-  .hero .v-v{object-position:50% 78%}
-  .hero .shade{position:absolute;inset:0;height:58svh;min-height:380px;z-index:1;background:linear-gradient(180deg,rgba(7,9,26,.55) 0%,rgba(7,9,26,0) 22%,rgba(7,9,26,0) 55%,var(--ink) 100%)}
-  .hero-in{position:relative;z-index:2;padding-top:0;margin-top:-118px;padding-bottom:0}
-  .hero .eyebrow{margin-bottom:18px;font-size:.6rem;letter-spacing:.22em;white-space:nowrap}
-  .hero .eyebrow::before{width:24px}
-  .say{display:grid;gap:8px;font-size:1rem;max-width:none}
-  .say .t{font:500 .62rem/1 var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:10px 0 0 4px}
-  .say .t:first-child{margin-top:0}
-  .ch{display:flex;justify-content:space-between;align-items:center;width:100%;padding:16px 18px;border-radius:14px;font:300 clamp(.98rem,4.6vw,1.15rem)/1.2 var(--display);letter-spacing:0;white-space:nowrap;text-align:left;background:rgba(13,17,38,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(226,194,122,.35)}
-  .ch::before{display:none}
-  .ch svg{width:18px;height:18px;flex:none}
-  .ch:active{box-shadow:inset 0 0 0 1px var(--champ);background:rgba(20,25,51,.9)}
-  .hero-row{margin-top:22px;gap:16px}
-  .hero-row .btn{width:100%}
-  .promise{justify-content:center;width:100%;font-size:.82rem;gap:6px 16px}
-  .hint,.steps-bar{display:none}
-  /* galleria: scorrimento centrato, una scheda alla volta */
-  .gal{grid-auto-columns:74%;gap:12px;padding:0 13% 6px;scroll-padding:0 13%;scroll-snap-type:x mandatory}
-  .card{scroll-snap-align:center;border-radius:10px}
-  .card .cap{left:18px;bottom:20px}
-  .card h3{font-size:1.35rem}
-  .gal-bar{display:block;height:2px;background:var(--line);margin:20px auto 0;width:120px;border-radius:2px;overflow:hidden}
-  .gal-bar i{display:block;height:100%;width:20%;background:var(--champ);transition:transform .3s var(--ease)}
-  /* formule: a fisarmonica */
-  .way{grid-template-columns:auto 1fr auto;gap:0 14px;padding:22px 0;cursor:pointer;align-items:center}
-  .way .no{grid-row:1}
-  .way h3{font-size:1.25rem;grid-column:2}
-  .way::after{content:"";grid-column:3;grid-row:1;width:12px;height:12px;border-right:1.5px solid var(--champ);border-bottom:1.5px solid var(--champ);transform:rotate(45deg) translate(-3px,-3px);transition:transform .35s var(--ease)}
-  .way.open::after{transform:rotate(-135deg) translate(-3px,-3px)}
-  .way p,.way .pick{grid-column:1/-1;display:none}
-  .way.open p{display:block;margin-top:14px;animation:up .5s var(--ease)}
-  .way.open .pick{display:inline-flex;margin-top:8px}
-  /* come funziona */
-  .how .media{aspect-ratio:4/5}
-  .how .media video{object-position:50% 30%}
-  .js .rv{transform:translateY(16px);transition-duration:.55s}
-  .how li{padding:26px 0;grid-template-columns:54px 1fr}
-  .how li::before{font-size:1.7rem}
-  /* spot e finale */
-  .spot-g{gap:44px}
-  .phone{width:86%}
-  .big3 li{flex-direction:column;align-items:flex-start;gap:4px;padding:16px 0}
-  .big3 b{font-size:1.05rem}
-  .big3 span{font-size:.85rem;text-align:left}
-  .last{min-height:78svh}
-  .faq-g{gap:26px}
-  summary{padding:22px 44px 22px 0}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .js .rv{opacity:1;transform:none}
-}
-</style>
 </head>
-<body id="top">
+<body>
 <script>document.documentElement.classList.add("js")</script>
 <a class="skip" href="#main">Vai al contenuto</a>
 <div class="progress" id="prog" aria-hidden="true"></div>
 
-<nav class="nav" id="nav" aria-label="Principale">
+<!-- ================= NAVIGAZIONE ================= -->
+<header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="#top"><i aria-hidden="true"></i><span>Auto su Misura</span></a>
-    <div class="links">
+    <a class="brand" href="#top" aria-label="Auto su Misura, torna all'inizio"><span class="mark" aria-hidden="true"></span><span class="brand-t">Auto su Misura</span></a>
+    <nav class="links" aria-label="Sezioni">
       <a href="#auto">Le auto</a>
       <a href="#formule">Formule</a>
       <a href="#come">Come funziona</a>
-      <a href="#perche">Perché noi</a>
-      <a href="#spot">Lo spot</a>
+      <a href="#vantaggi">Perché noi</a>
       <a href="#faq">Domande</a>
-    </div>
-    <button class="btn" type="button" data-open>Ricevi le proposte</button>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="bg" aria-hidden="true">
-    <video class="v-h" muted loop playsinline preload="none" poster="media/hero-h.jpg" data-hero="media/hero-h.mp4"></video>
-    <video class="v-v" muted loop playsinline preload="none" poster="media/hero-v.jpg" data-hero="media/hero-v.mp4"></video>
-  </div>
-  <div class="shade" aria-hidden="true"></div>
-  <div class="wrap hero-in">
-    <div class="reveal-hero">
-      <p class="eyebrow">Dimmi che auto vuoi</p>
-      <h1 class="say">
-        <span class="t">Voglio</span>
-        <button type="button" class="ch" id="wF" aria-haspopup="listbox" aria-expanded="false"><span id="tF">noleggiare</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-        <span class="t">un'auto</span>
-        <button type="button" class="ch" id="wB" aria-haspopup="listbox" aria-expanded="false"><span id="tB">di qualsiasi marca</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-        <span class="t">e spendere</span>
-        <button type="button" class="ch" id="wP" aria-haspopup="listbox" aria-expanded="false"><span id="tP">250–350 € al mese</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      </h1>
-      <div class="hero-row">
-        <button class="btn" type="button" data-open>Ricevi le proposte <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
-        <ul class="promise"><li>Gratis</li><li>Senza impegno</li><li>Nessuna telefonata non richiesta</li></ul>
-      </div>
-      <p class="hint">Tocca le parole in oro per cambiarle.</p>
-      <div class="steps-bar">
-        <div><b>01</b>Scrivi la tua frase</div>
-        <div><b>02</b>Lasci un contatto</div>
-        <div><b>03</b>Ricevi proposte scritte</div>
-      </div>
-    </div>
-    <div class="hero-frame" aria-hidden="true"><video muted loop playsinline preload="none" poster="media/hero-v.jpg" data-hero="media/hero-v.mp4"></video></div>
+    </nav>
+    <button class="btn btn-gold btn-sm" type="button" data-start>Inizia la richiesta</button>
   </div>
 </header>
 
 <main id="main">
 
-<section class="sec" id="auto" aria-labelledby="h-auto">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="rv"><p class="eyebrow">Qualsiasi auto</p><h2 class="h-l" id="h-auto">Parti da ciò<br>che <em>ti serve.</em></h2></div>
-      <p class="lead rv">Una compatta per la città, un SUV per la famiglia, una berlina per i viaggi. Non devi conoscere il catalogo: ci dici cosa cerchi e quanto vuoi spendere, al resto pensiamo noi.</p>
+<!-- ================= 1 · HERO ================= -->
+<section class="hero" id="top" aria-labelledby="h-hero">
+  <div class="hero-media" aria-hidden="true">
+    <video id="heroV" muted loop playsinline preload="none" poster="media/hero-v.jpg" data-src="media/hero-v.mp4"></video>
+    <span class="hero-tag">Riprese illustrative</span>
+  </div>
+  <div class="hero-body">
+    <p class="kicker">Intermediazione auto · Italia</p>
+    <h1 class="h1" id="h-hero">L'auto che vuoi,<br><span class="serif">cercata su misura.</span></h1>
+    <p class="hero-lead">Ci dici come vuoi averla, che marca e quanto spendere. Cerchiamo tra più concessionari e partner e ti mandiamo le proposte <strong>per iscritto</strong>.</p>
+
+    <div class="builder" role="group" aria-label="Inizia a definire la tua richiesta">
+      <button class="cfg" type="button" data-pick="f" aria-haspopup="listbox" aria-expanded="false"><span class="cfg-l">Come la vuoi</span><span class="cfg-v" data-out="formula">Noleggio a lungo termine</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="cfg" type="button" data-pick="b" aria-haspopup="listbox" aria-expanded="false"><span class="cfg-l">Marca</span><span class="cfg-v" data-out="marca">Qualsiasi marca</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="cfg" type="button" data-pick="p" aria-haspopup="listbox" aria-expanded="false"><span class="cfg-l" data-out="budgetLabel">Budget mensile</span><span class="cfg-v" data-out="budget">250–350 € al mese</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="btn btn-gold btn-block" type="button" data-start>Continua la richiesta <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
     </div>
-    <div class="gal" id="gal">
-      <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-compatta.jpg" data-src="media/c-compatta.mp4"></video><div class="cap"><span class="n">01 / 05</span><h3>Compatta</h3><p>Agile, facile da parcheggiare.</p></div></article>
-      <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-suv.jpg" data-src="media/c-suv.mp4"></video><div class="cap"><span class="n">02 / 05</span><h3>SUV</h3><p>Spazio, seduta alta, versatilità.</p></div></article>
-      <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-berlina.jpg" data-src="media/c-berlina.mp4"></video><div class="cap"><span class="n">03 / 05</span><h3>Berlina</h3><p>Comfort per i lunghi viaggi.</p></div></article>
-      <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-sportiva.jpg" data-src="media/c-sportiva.mp4"></video><div class="cap"><span class="n">04 / 05</span><h3>Sportiva</h3><p>Linea bassa, carattere.</p></div></article>
-      <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-premium.jpg" data-src="media/c-premium.mp4"></video><div class="cap"><span class="n">05 / 05</span><h3>Premium</h3><p>Materiali e dettagli di classe.</p></div></article>
-    </div>
-    <div class="gal-bar" aria-hidden="true"><i id="galI"></i></div>
+    <ul class="promises">
+      <li>Gratis per te</li><li>Senza impegno</li><li>Nessuna telefonata non richiesta</li>
+    </ul>
   </div>
 </section>
 
-<section class="sec" id="formule" aria-labelledby="h-ways" style="padding-top:0">
+<!-- ================= 2 · IL PROBLEMA ================= -->
+<section class="sec light problem" id="perche" aria-labelledby="h-prob">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="rv"><p class="eyebrow">Le formule</p><h2 class="h-l" id="h-ways">Quattro modi<br><em>per averla.</em></h2></div>
-      <p class="lead rv">Non serve sapere già quale sia quella giusta. Parti da quella che ti somiglia di più: puoi cambiare idea quando vuoi.</p>
+    <div class="tape" aria-hidden="true"></div>
+    <div class="prob-head rv">
+      <p class="eyebrow">Il problema</p>
+      <h2 class="h2" id="h-prob">Cercare un'auto non dovrebbe essere <span class="serif">un secondo lavoro.</span></h2>
     </div>
-    <div class="ways">
-      <div class="way rv"><span class="no">01</span><h3>Noleggio lungo termine</h3><p>Un canone mensile per una durata e un chilometraggio fissati. Di solito comprende assicurazione e manutenzione, ma dipende dall'offerta.<small>Fa per te se vuoi una spesa mensile fissa e meno pensieri.</small></p><button class="pick" type="button" data-f="0"><span>Scelgo il noleggio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>
-      <div class="way rv"><span class="no">02</span><h3>Acquisto</h3><p>Paghi l'auto subito e diventa tua. Nessuna rata, nessun vincolo di durata o chilometri.<small>Fa per te se hai la cifra e vuoi la massima libertà.</small></p><button class="pick" type="button" data-f="1"><span>Scelgo l'acquisto</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>
-      <div class="way rv"><span class="no">03</span><h3>Finanziamento</h3><p>Paghi a rate e l'auto è tua. Scegli tu anticipo e durata.<small>Fa per te se vuoi l'auto di proprietà senza pagarla tutta insieme.</small></p><button class="pick" type="button" data-f="2"><span>Scelgo il finanziamento</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>
-      <div class="way rv"><span class="no">04</span><h3>Leasing</h3><p>Paghi un canone per usarla. A fine contratto la riscatti, la restituisci o ne prendi un'altra.<small>Spesso scelto da partite IVA e aziende.</small></p><button class="pick" type="button" data-f="3"><span>Scelgo il leasing</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>
+    <div class="prob-grid">
+      <div class="prob-col rv">
+        <h3 class="prob-t">Da solo</h3>
+        <ol class="prob-list">
+          <li>Giri i concessionari uno per uno.</li>
+          <li>Ripeti ogni volta cosa cerchi.</li>
+          <li>Ricevi offerte a voce, difficili da confrontare.</li>
+          <li>Ti ritrovi con telefonate che non hai chiesto.</li>
+        </ol>
+      </div>
+      <div class="prob-col us rv">
+        <h3 class="prob-t">Con Auto su Misura</h3>
+        <ol class="prob-list">
+          <li>Descrivi l'auto una volta sola.</li>
+          <li>Cerchiamo tra più concessionari e partner.</li>
+          <li>Ricevi proposte scritte, facili da confrontare.</li>
+          <li>Ti contattiamo solo nel modo che scegli tu.</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="come" aria-labelledby="h-how" style="padding-top:0">
-  <div class="wrap how">
-    <div class="media rv"><video muted loop playsinline preload="none" poster="media/how.jpg" data-src="media/how.mp4" aria-hidden="true"></video></div>
-    <div>
-      <div class="rv" style="margin-bottom:40px"><p class="eyebrow">Come funziona</p><h2 class="h-l" id="h-how">Una frase.<br><em>Nient'altro.</em></h2></div>
-      <ol>
-        <li class="rv"><h3>Scrivi la tua frase</h3><p>Come la vuoi, di che marca e quanto vuoi spendere. Se vuoi, aggiungi qualche dettaglio.</p></li>
-        <li class="rv"><h3>Lasci un contatto</h3><p>Email o WhatsApp, come preferisci.</p></li>
-        <li class="rv"><h3>Ricevi le proposte</h3><p>Scritte e senza obbligo. Ti chiamiamo solo se lo chiedi.</p></li>
+<!-- ================= 3 · LE AUTO ================= -->
+<section class="sec dark cars" id="auto" aria-labelledby="h-cars">
+  <div class="wrap cars-grid">
+    <div class="cars-head rv">
+      <p class="eyebrow">Le auto</p>
+      <h2 class="h2" id="h-cars">Che auto <span class="serif">cerchi?</span></h2>
+      <p class="lead">Scegli il tipo di auto: lo aggiungiamo alla tua richiesta. Se non lo sai ancora, va benissimo lo stesso.</p>
+    </div>
+    <figure class="stage rv" aria-hidden="true">
+      <video id="stageV" muted loop playsinline preload="none" poster="media/c-suv.jpg"></video>
+      <figcaption><span id="stageN">02</span><span id="stageT">SUV</span></figcaption>
+    </figure>
+    <div class="types rv" role="radiogroup" aria-labelledby="h-cars" id="types"></div>
+    <p class="note-ill rv">Le riprese sono esempi illustrativi: non rappresentano offerte o auto disponibili.</p>
+  </div>
+</section>
+
+<!-- ================= 4 · LE FORMULE ================= -->
+<section class="sec light formule" id="formule" aria-labelledby="h-fx">
+  <div class="wrap">
+    <div class="tape" aria-hidden="true"></div>
+    <div class="fx-head rv">
+      <p class="eyebrow">Le formule</p>
+      <h2 class="h2" id="h-fx">Quattro modi <span class="serif">per averla.</span></h2>
+      <p class="lead">Non serve sapere già quale sia la migliore: scegli quella che ti somiglia di più, puoi cambiarla quando vuoi.</p>
+    </div>
+    <div class="fx" id="fx"></div>
+  </div>
+</section>
+
+<!-- ================= 5 · COME FUNZIONA ================= -->
+<section class="sec dark how" id="come" aria-labelledby="h-how">
+  <div class="wrap how-grid">
+    <figure class="how-media rv" aria-hidden="true">
+      <video muted loop playsinline preload="none" poster="media/how.jpg" data-src="media/how.mp4"></video>
+    </figure>
+    <div class="how-body">
+      <div class="rv">
+        <p class="eyebrow">Come funziona</p>
+        <h2 class="h2" id="h-how">Tre passaggi. <span class="serif">Nessuna sorpresa.</span></h2>
+      </div>
+      <ol class="steps">
+        <li class="rv"><span class="step-n">01</span><div><h3>Descrivi l'auto</h3><p>Formula, tipo di auto, marca e budget. Se vuoi, aggiungi alimentazione, durata, permuta e note.</p></div></li>
+        <li class="rv"><span class="step-n">02</span><div><h3>Scegli tu come essere contattato</h3><p>Email o WhatsApp. <strong>Nessuna telefonata non richiesta</strong>: ti chiamiamo solo se lo chiedi tu.</p></div></li>
+        <li class="rv"><span class="step-n">03</span><div><h3>Ricevi e confronta le proposte</h3><p>Arrivano per iscritto da concessionari e partner. Le valuti con calma, senza alcun impegno.</p></div></li>
       </ol>
+      <button class="btn btn-gold rv" type="button" data-start>Inizia la richiesta <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
     </div>
   </div>
 </section>
 
-<section class="sec" id="perche" aria-labelledby="h-vs" style="padding-top:0">
+<!-- ================= 6 · PERCHÉ CONVIENE + TRASPARENZA ================= -->
+<section class="sec light benefits" id="vantaggi" aria-labelledby="h-ben">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="rv"><p class="eyebrow">Perché noi</p><h2 class="h-l" id="h-vs">Da solo?<br><em>O con noi.</em></h2></div>
-      <p class="lead rv">Non siamo un concessionario: lavoriamo per te. Ci dici cosa cerchi una volta sola, e le proposte arrivano a te.</p>
-    </div>
-    <div class="vs">
-      <div class="col them rv">
-        <h3>Da solo</h3>
-        <ul>
-          <li>Giri i concessionari uno per uno</li>
-          <li>Ripeti ogni volta cosa cerchi</li>
-          <li>Telefonate e insistenze</li>
-          <li>Offerte a voce, difficili da confrontare</li>
-        </ul>
+    <div class="tape" aria-hidden="true"></div>
+    <div class="ben-grid">
+      <div class="ben-head rv">
+        <p class="eyebrow">Perché noi</p>
+        <h2 class="h2" id="h-ben">Conviene a te. <span class="serif">Ed è chiaro perché.</span></h2>
       </div>
-      <div class="col us rv">
-        <h3>Con Auto su Misura</h3>
-        <ul>
-          <li>Scrivi una frase, una volta sola</li>
-          <li>Proposte per iscritto, via email o WhatsApp</li>
-          <li>Ti chiamiamo solo se lo chiedi tu</li>
-          <li>Le confronti con calma. Gratis e senza impegno</li>
-        </ul>
-      </div>
-    </div>
-    <div class="vs-cta rv"><button class="btn" type="button" data-open>Ricevi le proposte <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button><small>Ci vuole meno di un minuto.</small></div>
-  </div>
-</section>
-
-<section class="sec spot" id="spot" aria-labelledby="h-spot">
-  <div class="wrap spot-g">
-    <div>
-      <div class="rv"><p class="eyebrow">Il vantaggio</p><h2 class="h-l" id="h-spot">Una sola richiesta.<br><em>Più proposte.</em></h2></div>
-      <p class="lead rv" style="margin-top:26px">Descrivi una volta sola l'auto che vuoi e ricevi le proposte per iscritto, via email o WhatsApp. Le confronti con calma, senza pressioni.</p>
-      <ul class="big3 rv">
-        <li><b>Gratis</b><span>Richiedere le proposte non costa nulla</span></li>
-        <li><b>Senza impegno</b><span>Non devi acquistare né firmare nulla</span></li>
-        <li><b>Niente chiamate</b><span>Ti chiamiamo solo se lo chiedi tu</span></li>
+      <ul class="ben-list">
+        <li class="rv"><h3>Gratis per te</h3><p>Richiedere e ricevere le proposte non costa nulla.</p></li>
+        <li class="rv"><h3>Senza impegno</h3><p>Non devi acquistare né firmare nulla. Decidi tu se e quando procedere.</p></li>
+        <li class="rv"><h3>Privati e aziende</h3><p>Puoi chiedere un'auto come privato oppure con Partita IVA o azienda.</p></li>
       </ul>
-    </div>
-    <div class="phone rv">
-      <video id="spotV" muted loop playsinline preload="none" poster="media/spot.jpg" data-src="media/spot.mp4" aria-label="Spot Auto su Misura: Dimmi che auto vuoi"></video>
-      <button class="snd" type="button" id="snd" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="sndW" d="M17 9l4 6M21 9l-4 6"/></svg><span id="sndT">Attiva audio</span></button>
+      <aside class="clear rv" aria-labelledby="h-clear">
+        <h3 id="h-clear">Come guadagniamo</h3>
+        <p>Il servizio è gratuito per te perché siamo remunerati dai concessionari e dai partner commerciali, attraverso provvigioni.</p>
+        <p>Non promettiamo prezzi, risparmi o disponibilità: le condizioni sono quelle scritte nelle proposte e dipendono dai partner.</p>
+      </aside>
     </div>
   </div>
 </section>
 
-<section class="sec" id="faq" aria-labelledby="h-faq">
-  <div class="wrap faq-g">
-    <div class="rv"><p class="eyebrow">Domande</p><h2 class="h-l" id="h-faq">Tutto<br><em>chiaro.</em></h2></div>
+<!-- ================= 7 · IL FILM ================= -->
+<section class="film" id="film" aria-labelledby="h-film">
+  <div class="film-media">
+    <video id="filmV" muted loop playsinline preload="none" poster="media/spot.jpg" data-src="media/spot.mp4" aria-label="Spot Auto su Misura: Dimmi che auto vuoi"></video>
+  </div>
+  <div class="film-body rv">
+    <p class="eyebrow">Il film</p>
+    <h2 class="h2" id="h-film">Dimmi che <span class="serif">auto vuoi.</span></h2>
+    <p class="lead">Venti secondi per raccontare Auto su Misura.</p>
+    <button class="btn btn-line" type="button" id="filmPlay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span id="filmPlayT">Guarda con l'audio</span></button>
+  </div>
+</section>
+
+<!-- ================= 8 · DOMANDE ================= -->
+<section class="sec light faq" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow">Domande</p>
+      <h2 class="h2" id="h-faq">Tutto <span class="serif">chiaro.</span></h2>
+    </div>
     <div class="qa rv">
-      <details><summary>Quanto costa il servizio?</summary><p class="a">Per te niente. Richiedere le proposte è gratuito e non ti impegna ad acquistare o firmare nulla.</p></details>
-      <details><summary>Devo parlare con qualcuno al telefono?</summary><p class="a">No. Le proposte arrivano scritte, per email o su WhatsApp. Ti chiamiamo solo se lo chiedi tu.</p></details>
-      <details><summary>Non so se comprare o noleggiare. Cosa faccio?</summary><p class="a">Guarda <a href="#formule">i quattro modi</a> e scegli quello che ti somiglia di più: è solo un punto di partenza. Se hai dubbi, scrivilo nelle note: ne terremo conto.</p></details>
-      <details><summary>Lavorate per un solo concessionario?</summary><p class="a">No. Non siamo un concessionario: cerchiamo le proposte tra più concessionari e marche, in base a quello che ci chiedi.</p></details>
-      <details><summary>Posso dare in permuta la mia auto?</summary><p class="a">Sì: scrivilo nei dettagli della richiesta, nelle note. Ne teniamo conto quando prepariamo le proposte.</p></details>
-      <details><summary>Ho la partita IVA. Cambia qualcosa?</summary><p class="a">Può cambiare: per aziende e professionisti alcune formule hanno regole e vantaggi diversi. Lo indichi quando lasci i contatti e ne teniamo conto.</p></details>
-      <details><summary>Cosa fate con i miei dati?</summary><p class="a">Li usiamo solo per prepararti le proposte che hai chiesto. Tutti i dettagli sono nell'<a href="privacy.html">informativa privacy</a>.</p></details>
+      <details><summary>Quanto costa il servizio?</summary><p>Per te niente. Richiedere le proposte è gratuito e non ti impegna ad acquistare o firmare nulla.</p></details>
+      <details><summary>Se è gratis, come guadagnate?</summary><p>Siamo remunerati dai concessionari e dai partner commerciali attraverso provvigioni. Per questo il servizio è gratuito per chi chiede le proposte.</p></details>
+      <details><summary>Mi chiamerete al telefono?</summary><p>No, a meno che non sia tu a chiederlo. Scegli tu se ricevere le proposte per email o su WhatsApp.</p></details>
+      <details><summary>Siete un concessionario?</summary><p>No. Siamo un servizio di intermediazione: cerchiamo le proposte tra più concessionari e partner commerciali, in base a quello che chiedi.</p></details>
+      <details><summary>Non so quale formula scegliere. Cosa faccio?</summary><p>Scegli quella che ti somiglia di più: è solo un punto di partenza e puoi cambiarla quando vuoi. Se hai dubbi, scrivilo nelle note.</p></details>
+      <details><summary>Ho la Partita IVA. Cambia qualcosa?</summary><p>Può cambiare: per aziende e professionisti alcune formule hanno regole e vantaggi diversi. Lo indichi nella richiesta e ne teniamo conto.</p></details>
+      <details><summary>Posso dare in permuta la mia auto?</summary><p>Sì. Lo indichi nei dettagli della richiesta e ne teniamo conto quando prepariamo le proposte.</p></details>
+      <details><summary>Cosa fate con i miei dati?</summary><p>Li usiamo solo per prepararti le proposte che hai chiesto. I dettagli sono nell'<a href="privacy.html">informativa privacy</a>.</p></details>
     </div>
   </div>
 </section>
 
-<section class="last" id="last" aria-labelledby="h-last">
+<!-- ================= 9 · CHIUSURA ================= -->
+<section class="final" id="inizia" aria-labelledby="h-final">
   <video muted loop playsinline preload="none" poster="media/last.jpg" data-src="media/last.mp4" aria-hidden="true"></video>
-  <div class="wrap rv">
-    <p class="eyebrow">Auto su Misura</p>
-    <h2 class="h-xl" id="h-last">Che auto<br><em>vuoi?</em></h2>
-    <p class="lead">La tua frase è pronta. Dicci dove mandarti le proposte.</p>
-    <button class="btn" type="button" data-open>Ricevi le proposte <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+  <div class="wrap final-in rv">
+    <h2 class="h1" id="h-final">Che auto <span class="serif">vuoi?</span></h2>
+    <p class="lead">Una sola richiesta, più proposte scritte. Gratis e senza impegno.</p>
+    <button class="btn btn-gold" type="button" data-start>Inizia la richiesta <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
   </div>
 </section>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <div class="fg">
-      <div><a class="logo" href="#top" style="margin-bottom:16px"><i aria-hidden="true"></i><span>Auto su Misura</span></a><p style="margin:0;max-width:40ch">Dimmi che auto vuoi, ti mando le proposte. Gratis, per iscritto, senza telefonate che non hai chiesto.</p></div>
-      <div><h4>Esplora</h4><ul><li><a href="#auto">Le auto</a></li><li><a href="#formule">Formule</a></li><li><a href="#come">Come funziona</a></li><li><a href="#perche">Perché noi</a></li><li><a href="#spot">Lo spot</a></li></ul></div>
-      <div><h4>Info</h4><ul><li><a href="#faq">Domande frequenti</a></li><li><a href="privacy.html">Informativa privacy</a></li></ul></div>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span class="brand-t">Auto su Misura</span></a>
+        <p>Servizio di intermediazione automobilistica. Non siamo un concessionario: raccogliamo la tua richiesta e ti inviamo proposte scritte di concessionari e partner commerciali.</p>
+      </div>
+      <nav aria-label="Sezioni del sito"><h2 class="foot-t">Esplora</h2><ul><li><a href="#auto">Le auto</a></li><li><a href="#formule">Formule</a></li><li><a href="#come">Come funziona</a></li><li><a href="#vantaggi">Perché noi</a></li><li><a href="#film">Il film</a></li></ul></nav>
+      <div><h2 class="foot-t">Info</h2><ul><li><a href="#faq">Domande frequenti</a></li><li><a href="privacy.html">Informativa privacy</a></li></ul></div>
     </div>
     <div class="legal">
-      <span>Le proposte sono indicative e dipendono dall'approvazione del partner che eroga il servizio.</span>
-      <span id="company" hidden></span>
-      <span>Riprese: Pexels (licenza Pexels). Musica: Mixkit.</span>
+      <p>Le proposte sono indicative e dipendono dalle condizioni e dall'approvazione dei partner che erogano il servizio.</p>
+      <p id="company" hidden></p>
+      <p>Riprese: Pexels (licenza Pexels). Musica e voce dello spot: generate con ElevenLabs.</p>
     </div>
   </div>
 </footer>
 
+<!-- ================= RIEPILOGO SEMPRE PRESENTE ================= -->
+<aside class="dock" id="dock" aria-label="La tua richiesta" aria-hidden="true">
+  <div class="dock-in">
+    <div class="dock-txt"><span class="dock-l">La tua richiesta</span><span class="dock-v" id="dockV"></span></div>
+    <button class="btn btn-gold btn-sm" type="button" data-start tabindex="-1">Continua <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= MENU DI SCELTA ================= -->
 <div class="pk" id="pk" hidden>
   <div class="pk-bg" id="pkBg"></div>
   <div class="pk-box" id="pkBox" role="dialog" aria-modal="true" aria-labelledby="pkT">
-    <div class="pk-h"><b id="pkT"></b><button type="button" class="x" id="pkX" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <div class="pk-l" id="pkL" role="listbox"></div>
+    <div class="pk-h"><h2 id="pkT"></h2><button type="button" class="x" id="pkX" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="pk-l" id="pkL" role="listbox" aria-labelledby="pkT"></div>
   </div>
 </div>
 
-<div class="stick" id="stick"><button class="btn" type="button" id="open2" data-open tabindex="-1">Ricevi le proposte</button></div>
-
-<dialog id="dlg" aria-labelledby="dT">
-  <div class="dl-h"><span class="eyebrow">La tua richiesta</span><button class="x" type="button" id="close" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-  <div class="dl-b" id="sheet">
-    <h2 id="dT">Dove ti mandiamo le proposte?</h2>
-    <p class="recap" id="recap"></p>
-    <form id="f" novalidate>
-      <div class="hp" aria-hidden="true"><label>Non compilare <input type="text" name="sito_web" tabindex="-1" autocomplete="off"></label></div>
-      <input type="hidden" name="rif" id="rif">
-      <div class="fld"><label for="nome">Il tuo nome</label><input class="inp" type="text" id="nome" name="nome" autocomplete="name" placeholder="Come ti chiami?"></div>
-      <fieldset>
-        <legend class="lbl">Come preferisci essere contattato</legend>
-        <div class="seg"><input type="radio" name="canale" id="ca1" value="Email" checked><label for="ca1">Email</label><input type="radio" name="canale" id="ca2" value="WhatsApp"><label for="ca2">WhatsApp</label></div>
-      </fieldset>
-      <div class="fld" id="bE"><label for="email">La tua email</label><input class="inp" type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@esempio.it"></div>
-      <div class="fld" id="bT" hidden><label for="tel">Il tuo numero WhatsApp</label><input class="inp" type="tel" id="tel" name="telefono" autocomplete="tel" inputmode="tel" placeholder="333 1234567"><p class="note">Ti scriviamo su WhatsApp. Ti chiamiamo solo se lo chiedi.</p></div>
-      <fieldset>
-        <legend class="lbl">Per chi è l'auto?</legend>
-        <div class="seg"><input type="radio" name="tipo_cliente" id="tc1" value="Privato" checked><label for="tc1">Per me</label><input type="radio" name="tipo_cliente" id="tc2" value="Partita IVA o azienda"><label for="tc2">Partita IVA o azienda</label></div>
-      </fieldset>
-      <details class="more">
-        <summary>Aggiungi dettagli (facoltativo)</summary>
-        <div>
-          <div class="fld"><label for="nota">Vuoi dirci altro?</label><textarea class="inp" id="nota" name="note" rows="3" placeholder="Es. mi serve per la famiglia, ho un'auto da dare in permuta…"></textarea></div>
-          <div class="fld"><label for="modello">Hai un modello in mente?</label><input class="inp" type="text" id="modello" name="modello" placeholder="Es. 500, Golf, Classe G"></div>
-          <fieldset><legend class="lbl">Alimentazione</legend><div class="chips" data-g="alimentazione"></div></fieldset>
-          <fieldset><legend class="lbl">Nuova o usata</legend><div class="chips" data-g="stato"></div></fieldset>
-          <div id="rate">
-            <fieldset><legend class="lbl">Per quanto tempo</legend><div class="chips" data-g="durata"></div></fieldset>
-            <fieldset><legend class="lbl">Km all'anno</legend><div class="chips" data-g="km"></div></fieldset>
-            <fieldset><legend class="lbl">Anticipo</legend><div class="chips" data-g="anticipo"></div></fieldset>
-          </div>
-        </div>
-      </details>
-      <label class="chk"><input type="checkbox" id="privacy" name="privacy"><span>Ho letto l'<a href="privacy.html" target="_blank" rel="noopener">informativa privacy</a> e acconsento all'uso dei miei dati per ricevere le proposte che ho richiesto.</span></label>
-      <p class="err" id="err" role="alert"></p>
-      <button class="btn send" type="submit" id="send">Invia la richiesta</button>
-      <ul class="reassure"><li>Gratis</li><li>Senza impegno</li><li>Ti chiamiamo solo se lo chiedi</li></ul>
-    </form>
+<!-- ================= LA RICHIESTA (percorso guidato) ================= -->
+<dialog class="req" id="req" aria-labelledby="reqT">
+  <div class="req-top">
+    <div class="req-bar">
+      <span class="brand brand-sm"><span class="mark" aria-hidden="true"></span><span class="brand-t" id="reqT">La tua richiesta</span></span>
+      <button class="x" type="button" id="reqX" aria-label="Chiudi la richiesta"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ol class="stepper" id="stepper" aria-label="Avanzamento">
+      <li data-s="1">L'auto</li><li data-s="2">Dettagli</li><li data-s="3">Contatto</li><li data-s="4">Riepilogo</li>
+    </ol>
+    <div class="meter" aria-hidden="true"><i id="meterI"></i></div>
   </div>
-  <div class="ok" id="ok" hidden tabindex="-1">
-    <div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-    <h2>Richiesta inviata</h2>
-    <p id="okText">Ti scriviamo non appena le proposte sono pronte.</p>
+
+  <form id="f" class="req-body" novalidate>
+    <div class="hp" aria-hidden="true"><label>Non compilare <input type="text" name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+    <input type="hidden" name="rif" id="rif">
+
+    <!-- PASSO 1 -->
+    <section class="pane" data-step="1" aria-labelledby="s1t">
+      <h2 class="pane-t" id="s1t">L'auto che cerchi</h2>
+      <p class="pane-s">Quattro scelte veloci. Puoi cambiarle in ogni momento.</p>
+      <fieldset class="fs"><legend>Come vuoi averla</legend><div class="opts opts-2" id="oFormula"></div></fieldset>
+      <fieldset class="fs"><legend>Tipo di auto</legend><div class="chips" id="oTipo"></div></fieldset>
+      <div class="row2">
+        <div class="fld"><label for="marca">Marca</label><div class="sel"><select id="marca" name="marca"></select></div></div>
+        <div class="fld"><label for="modello">Modello <span class="opt-l">facoltativo</span></label><input class="inp" type="text" id="modello" name="modello" placeholder="Es. 500, Golf, Classe A" autocomplete="off"></div>
+      </div>
+      <fieldset class="fs"><legend id="lBudget">Budget mensile</legend><div class="chips" id="oBudget"></div></fieldset>
+    </section>
+
+    <!-- PASSO 2 -->
+    <section class="pane" data-step="2" aria-labelledby="s2t" hidden>
+      <h2 class="pane-t" id="s2t">Qualche dettaglio</h2>
+      <p class="pane-s">Tutto facoltativo: più ci dici, più le proposte saranno precise.</p>
+      <fieldset class="fs"><legend>Alimentazione</legend><div class="chips" data-g="alimentazione"></div></fieldset>
+      <fieldset class="fs"><legend>Nuova, Km 0 o usata</legend><div class="chips" data-g="stato"></div></fieldset>
+      <div id="rateBox">
+        <fieldset class="fs"><legend>Per quanto tempo</legend><div class="chips" data-g="durata"></div></fieldset>
+        <fieldset class="fs"><legend>Chilometri all'anno</legend><div class="chips" data-g="km"></div></fieldset>
+        <fieldset class="fs"><legend>Anticipo</legend><div class="chips" data-g="anticipo"></div></fieldset>
+      </div>
+      <fieldset class="fs"><legend>Hai un'auto da dare in permuta?</legend><div class="chips" data-g="permuta"></div></fieldset>
+      <div class="fld" id="permBox" hidden><label for="auto_permuta">Quale auto daresti in permuta? <span class="opt-l">facoltativo</span></label><input class="inp" type="text" id="auto_permuta" name="auto_permuta" placeholder="Es. Fiat Panda 2017, 90.000 km"></div>
+      <div class="fld"><label for="note">Note <span class="opt-l">facoltativo</span></label><textarea class="inp" id="note" name="note" rows="3" placeholder="Es. mi serve per la famiglia, cerco il cambio automatico…"></textarea></div>
+    </section>
+
+    <!-- PASSO 3 -->
+    <section class="pane" data-step="3" aria-labelledby="s3t" hidden>
+      <h2 class="pane-t" id="s3t">Dove ti mandiamo le proposte?</h2>
+      <p class="pane-s">Scegli tu il canale. <strong>Nessuna telefonata non richiesta.</strong></p>
+      <div class="fld"><label for="nome">Il tuo nome</label><input class="inp" type="text" id="nome" name="nome" autocomplete="name" placeholder="Come ti chiami?" aria-describedby="eNome"><p class="fe" id="eNome"></p></div>
+      <fieldset class="fs"><legend>Come vuoi ricevere le proposte</legend>
+        <div class="opts opts-2">
+          <input type="radio" name="canale" id="ca1" value="Email" checked><label class="opt" for="ca1"><b>Email</b><span>Le proposte nella tua casella</span></label>
+          <input type="radio" name="canale" id="ca2" value="WhatsApp"><label class="opt" for="ca2"><b>WhatsApp</b><span>Ti scriviamo, non ti chiamiamo</span></label>
+        </div>
+      </fieldset>
+      <div class="fld" id="bE"><label for="email">La tua email</label><input class="inp" type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@esempio.it" aria-describedby="eEmail"><p class="fe" id="eEmail"></p></div>
+      <div class="fld" id="bT" hidden><label for="tel">Il tuo numero WhatsApp</label><input class="inp" type="tel" id="tel" name="telefono" autocomplete="tel" inputmode="tel" placeholder="333 123 4567" aria-describedby="eTel tTel"><p class="fe" id="eTel"></p><p class="hint" id="tTel">Lo usiamo solo per scriverti su WhatsApp. Ti chiamiamo solo se lo chiedi tu.</p></div>
+      <fieldset class="fs"><legend>Per chi è l'auto?</legend>
+        <div class="opts opts-2">
+          <input type="radio" name="tipo_cliente" id="tc1" value="Privato" checked><label class="opt" for="tc1"><b>Per me</b><span>Privato</span></label>
+          <input type="radio" name="tipo_cliente" id="tc2" value="Partita IVA o azienda"><label class="opt" for="tc2"><b>Partita IVA</b><span>Professionista o azienda</span></label>
+        </div>
+      </fieldset>
+      <label class="chk"><input type="checkbox" id="privacy" name="privacy" aria-describedby="ePriv"><span>Ho letto l'<a href="privacy.html" target="_blank" rel="noopener">informativa privacy</a> e acconsento all'uso dei miei dati per ricevere le proposte che ho richiesto.</span></label>
+      <p class="fe" id="ePriv"></p>
+    </section>
+
+    <!-- PASSO 4 -->
+    <section class="pane" data-step="4" aria-labelledby="s4t" hidden>
+      <h2 class="pane-t" id="s4t">Controlla la richiesta</h2>
+      <p class="pane-s">Se è tutto giusto, inviala. Altrimenti tocca «Modifica».</p>
+      <div class="sum" id="sum"></div>
+      <p class="demo-note" id="demoNote">Versione dimostrativa: il modulo non è ancora collegato, quindi la richiesta non verrà inviata a nessuno.</p>
+    </section>
+  </form>
+
+  <!-- ESITO -->
+  <section class="done" id="done" hidden tabindex="-1" aria-labelledby="doneT">
+    <div class="done-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <p class="eyebrow" id="doneK">Anteprima</p>
+    <h2 class="pane-t" id="doneT">Anteprima completata</h2>
+    <p class="pane-s" id="doneP">Questa è una versione dimostrativa del sito: la richiesta <strong>non è stata inviata</strong> e nessun dato è stato trasmesso.</p>
+    <p class="done-sub" id="doneSub">Ecco la richiesta che verrà inviata quando il modulo sarà collegato:</p>
+    <div class="sum" id="doneSum"></div>
     <a class="wa" id="waLink" href="#" hidden target="_blank" rel="noopener">Scrivici su WhatsApp →</a>
-    <div class="demo" id="demo" hidden>Anteprima: il modulo non è ancora collegato, quindi nessun dato è stato inviato.</div>
-    <button type="button" class="lnk" id="more">Fai un'altra richiesta</button>
+    <div class="done-act">
+      <button class="btn btn-gold" type="button" id="doneClose">Chiudi</button>
+      <button class="btn btn-line" type="button" id="doneEdit">Modifica la richiesta</button>
+    </div>
+  </section>
+
+  <div class="req-foot" id="reqFoot">
+    <p class="fe fe-main" id="err" role="alert"></p>
+    <div class="req-nav">
+      <button class="btn btn-line" type="button" id="back">Indietro</button>
+      <button class="btn btn-gold" type="button" id="next">Avanti <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+    </div>
   </div>
 </dialog>
 
-<script>
-/* ====== DA CONFIGURARE ====== */
-// 1) Crea un modulo gratuito su https://formspree.io e incolla qui il suo indirizzo (es. https://formspree.io/f/abcdwxyz).
-//    Ogni richiesta arriva via mail e si esporta in CSV. Finché è vuoto la pagina funziona in modalità anteprima.
-const FORM_ENDPOINT = "";
-// 2) Facoltativo: numero WhatsApp con prefisso, senza + né spazi (es. 393331234567).
-const WHATSAPP = "";
-// 3) Facoltativo: ragione sociale e P.IVA da mostrare in fondo alla pagina.
-const COMPANY = "";
-/* ============================ */
-
-const $ = s => document.querySelector(s);
-const $$ = s => [...document.querySelectorAll(s)];
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const f = $("#f"), dlg = $("#dlg");
-
-const FORMULE = [
-  ["noleggiare", "Noleggio lungo termine"], ["comprare", "Acquisto"], ["finanziare", "Finanziamento"], ["prendere in leasing", "Leasing"]
-];
-const FSUB = ["Canone mensile, a fine contratto la restituisci", "Paghi subito e l'auto è tua", "Paghi a rate e l'auto è tua", "Canone mensile, a fine contratto decidi tu"];
-const MARCHE = ["Fiat", "Volkswagen", "Toyota", "Peugeot", "Renault", "Citroën", "Opel", "Ford", "Dacia", "Hyundai", "Kia", "Jeep", "BMW", "Audi", "Mercedes", "Volvo", "Tesla"];
-const RATE = ["fino a 250 € al mese", "250–350 € al mese", "350–500 € al mese", "500–700 € al mese", "oltre 700 € al mese"];
-const TOT = ["fino a 10.000 €", "10.000–20.000 €", "20.000–30.000 €", "30.000–45.000 €", "oltre 45.000 €"];
-const GROUPS = {
-  alimentazione: ["Benzina", "Diesel", "Ibrida", "Elettrica", "GPL o metano", "Indifferente"],
-  stato: ["Nuova", "Km 0", "Usata", "Indifferente"],
-  durata: ["24 mesi", "36 mesi", "48 mesi", "60 mesi", "Non so"],
-  km: ["Fino a 10.000", "10.000–20.000", "20.000–30.000", "Oltre 30.000"],
-  anticipo: ["Nessuno", "Fino a 2.000 €", "Oltre 2.000 €"]
-};
-const DEF = { alimentazione: "Indifferente", stato: "Indifferente", durata: "36 mesi", km: "10.000–20.000", anticipo: "Nessuno" };
-const S = { f: 0, b: "Qualsiasi marca", bl: "di qualsiasi marca", p: 1 };
-const budgetList = () => FORMULE[S.f][1] === "Acquisto" ? TOT : RATE;
-
-function swap(el) { if (reduce) return; el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap"); }
-function sync(changed) {
-  const bl = budgetList(); if (S.p >= bl.length) S.p = 1;
-  $("#tF").textContent = FORMULE[S.f][0]; $("#tB").textContent = S.bl; $("#tP").textContent = bl[S.p];
-  $("#wF").setAttribute("aria-label", "Come la vuoi: " + FORMULE[S.f][0]);
-  $("#wB").setAttribute("aria-label", "Marca: " + S.bl);
-  $("#wP").setAttribute("aria-label", "Quanto vuoi spendere: " + bl[S.p]);
-  const acq = FORMULE[S.f][1] === "Acquisto";
-  $("#rate").hidden = acq; $$("#rate input").forEach(i => i.disabled = acq);
-  if (changed) swap(changed);
-}
-
-/* ---------- menu di scelta ---------- */
-const pk = $("#pk"), pkL = $("#pkL"), pkBox = $("#pkBox");
-let pkFrom = null;
-function pkItems(kind) {
-  if (kind === "f") return FORMULE.map((o, i) => ({ k: i, m: o[0].charAt(0).toUpperCase() + o[0].slice(1), s: FSUB[i], sel: i === S.f })).concat([{ link: 1, m: "Non so ancora come averla", s: "Guarda i quattro modi spiegati bene" }]);
-  if (kind === "b") return [{ k: "Qualsiasi marca", m: "Qualsiasi marca", bl: "di qualsiasi marca", wide: 1 }].concat(MARCHE.map(m => ({ k: m, m, bl: m })), [{ k: "Altra marca", m: "Altra marca", bl: "di un'altra marca", wide: 1 }]).map(o => Object.assign(o, { sel: o.k === S.b }));
-  return budgetList().map((o, i) => ({ k: i, m: o, sel: i === S.p }));
-}
-function pkOpen(kind, btn) {
-  pkFrom = btn;
-  $("#pkT").textContent = kind === "f" ? "Come la vuoi" : kind === "b" ? "Che marca" : (FORMULE[S.f][1] === "Acquisto" ? "Quanto vuoi spendere" : "Quanto al mese");
-  pkL.className = "pk-l" + (kind === "b" ? " g" : "");
-  const items = pkItems(kind);
-  pkL.innerHTML = items.map((o, i) => `<button type="button" class="opt${o.wide ? " wide" : ""}${o.link ? " lk" : ""}" role="option" data-i="${i}" aria-selected="${!!o.sel}"><span><span class="m">${o.m}</span>${o.s ? `<span class="s">${o.s}</span>` : ""}</span><span class="ck"></span></button>`).join("");
-  pkL._kind = kind; pkL._items = items;
-  pk.hidden = false; btn.setAttribute("aria-expanded", "true");
-  const st = pkBox.style; st.left = st.top = st.bottom = st.width = st.maxHeight = "";
-  if (matchMedia("(min-width:760px)").matches) {
-    const r = btn.getBoundingClientRect(), w = kind === "b" ? 470 : 400, gap = 14;
-    const below = innerHeight - r.bottom - gap - 16, above = r.top - gap - 16;
-    st.width = w + "px"; st.left = Math.max(16, Math.min(r.left, innerWidth - w - 16)) + "px";
-    if (below >= 320 || below >= above) { st.top = (r.bottom + gap) + "px"; st.maxHeight = Math.min(560, below) + "px"; }
-    else { st.bottom = (innerHeight - r.top + gap) + "px"; st.maxHeight = Math.min(560, above) + "px"; }
-  } else document.documentElement.classList.add("lock");
-  const cur = pkL.querySelector('[aria-selected="true"]') || pkL.firstElementChild;
-  setTimeout(() => { cur.focus({ preventScroll: true }); cur.scrollIntoView({ block: "nearest" }); }, 30);
-}
-function pkClose() {
-  if (pk.hidden) return;
-  pk.hidden = true; document.documentElement.classList.remove("lock");
-  if (pkFrom) { pkFrom.setAttribute("aria-expanded", "false"); pkFrom.focus({ preventScroll: true }); }
-}
-pkL.addEventListener("click", e => {
-  const o = e.target.closest(".opt"); if (!o) return;
-  const it = pkL._items[+o.dataset.i], kind = pkL._kind;
-  if (it.link) { pkClose(); $("#formule").scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); return; }
-  if (kind === "f") S.f = it.k; else if (kind === "b") { S.b = it.k; S.bl = it.bl; } else S.p = it.k;
-  const btn = pkFrom; sync(btn); pkClose();
-});
-pkBox.addEventListener("keydown", e => {
-  if (e.key !== "Tab") return;
-  const b = [...pkBox.querySelectorAll("button")], first = b[0], last = b[b.length - 1];
-  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-});
-pkL.addEventListener("keydown", e => {
-  const os = [...pkL.querySelectorAll(".opt")], i = os.indexOf(document.activeElement), g = pkL.classList.contains("g");
-  const step = { ArrowDown: g ? 3 : 1, ArrowUp: g ? -3 : -1, ArrowRight: 1, ArrowLeft: -1 }[e.key];
-  if (step) { e.preventDefault(); os[Math.max(0, Math.min(os.length - 1, i + step))].focus(); }
-});
-addEventListener("scroll", () => { if (!pk.hidden && matchMedia("(min-width:760px)").matches) pkClose(); }, { passive: true });
-$("#pkBg").addEventListener("click", pkClose); $("#pkX").addEventListener("click", pkClose);
-document.addEventListener("keydown", e => { if (e.key === "Escape") pkClose(); });
-$("#wF").addEventListener("click", e => pkOpen("f", e.currentTarget));
-$("#wB").addEventListener("click", e => pkOpen("b", e.currentTarget));
-$("#wP").addEventListener("click", e => pkOpen("p", e.currentTarget));
-
-/* ---------- formule ---------- */
-function toTop() { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); }
-$$(".pick").forEach(b => b.addEventListener("click", () => { S.f = +b.dataset.f; sync(); toTop(); setTimeout(() => swap($("#wF")), reduce ? 0 : 500); }));
-
-/* ---------- telefono: formule a fisarmonica, indicatore della galleria ---------- */
-(function () {
-  const ways = $$(".way"), mob = matchMedia("(max-width:759px)");
-  ways.forEach((w, i) => {
-    if (i === 0) w.classList.add("open");
-    w.addEventListener("click", e => {
-      if (!mob.matches || e.target.closest(".pick")) return;
-      const was = w.classList.contains("open");
-      ways.forEach(x => x.classList.remove("open"));
-      if (!was) w.classList.add("open");
-    });
-  });
-  const gal = $("#gal"), bar = $("#galI");
-  gal.addEventListener("scroll", () => {
-    const max = gal.scrollWidth - gal.clientWidth; if (max <= 0) return;
-    bar.style.transform = `translateX(${(gal.scrollLeft / max) * 400}%)`;
-  }, { passive: true });
-})();
-
-/* ---------- dettagli facoltativi ---------- */
-function chips() {
-  $$("[data-g]").forEach(el => { const g = el.dataset.g;
-    el.innerHTML = GROUPS[g].map((o, i) => `<input type="radio" name="${g}" id="${g}-${i}" value="${o}"${o === DEF[g] ? " checked" : ""}><label for="${g}-${i}">${o}</label>`).join(""); });
-}
-function channel() { const tel = f.canale.value !== "Email"; $("#bT").hidden = !tel; $("#bE").hidden = tel; }
-f.querySelectorAll('input[name="canale"]').forEach(r => r.addEventListener("change", channel));
-const REF = new URLSearchParams(location.search).get("rif") || "";
-$("#rif").value = REF;
-
-/* ---------- pannello richiesta ---------- */
-function frase() { return `Voglio <b>${$("#tF").textContent}</b> un'auto <b>${$("#tB").textContent}</b> e spendere <b>${$("#tP").textContent}</b>.`; }
-function openSheet() {
-  pkClose();
-  $("#recap").innerHTML = frase() + ` <button type="button" class="lnk" id="editF">Modifica</button>`; $("#err").textContent = "";
-  $("#editF").onclick = () => { closeSheet(); toTop(); setTimeout(() => $("#wF").focus({ preventScroll: true }), reduce ? 0 : 500); };
-  $("#ok").hidden = true; $("#sheet").hidden = false;
-  if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute("open", "");
-  document.documentElement.classList.add("lock");
-  setTimeout(() => $("#nome").focus({ preventScroll: true }), 80);
-}
-function closeSheet() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); document.documentElement.classList.remove("lock"); }
-dlg.addEventListener("close", () => document.documentElement.classList.remove("lock"));
-dlg.addEventListener("click", e => { if (e.target === dlg) closeSheet(); });
-$("#close").addEventListener("click", closeSheet);
-$$("[data-open]").forEach(b => b.addEventListener("click", openSheet));
-
-function valida() {
-  if ($("#nome").value.trim().length < 2) return ["Scrivi il tuo nome.", "#nome"];
-  if (f.canale.value === "Email") { if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($("#email").value.trim())) return ["Controlla l'email: sembra incompleta.", "#email"]; }
-  else if (($("#tel").value.match(/\d/g) || []).length < 8) return ["Controlla il numero: sembra incompleto.", "#tel"];
-  if (!$("#privacy").checked) return ["Per inviare serve il consenso alla privacy.", "#privacy"];
-  return null;
-}
-f.addEventListener("submit", async e => {
-  e.preventDefault();
-  $$(".inp").forEach(i => i.removeAttribute("aria-invalid"));
-  const bad = valida(), err = $("#err");
-  if (bad) { err.textContent = bad[0]; const el = $(bad[1]); if (el.classList.contains("inp")) el.setAttribute("aria-invalid", "true"); el.focus(); return; }
-  const d = Object.fromEntries(new FormData(f).entries());
-  if (d.sito_web) return;
-  delete d.sito_web; delete d.privacy;
-  d.formula = FORMULE[S.f][1]; d.veicolo = S.b; d.budget = $("#tP").textContent;
-  d.data_richiesta = new Date().toLocaleString("it-IT");
-  const btn = $("#send"); btn.disabled = true; btn.textContent = "Invio in corso…"; err.textContent = "";
-  try {
-    if (FORM_ENDPOINT) {
-      const r = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(d) });
-      if (!r.ok) throw new Error();
-    }
-    const dove = d.canale === "Email" ? d.email : d.telefono;
-    $("#okText").textContent = "Ti scriviamo su " + dove + " non appena le proposte sono pronte.";
-    $("#demo").hidden = !!FORM_ENDPOINT;
-    $("#sheet").hidden = true; $("#ok").hidden = false; $("#ok").focus({ preventScroll: true }); dlg.scrollTop = 0;
-  } catch (_) { err.textContent = "Non siamo riusciti a inviare la richiesta. Controlla la connessione e riprova."; }
-  finally { btn.disabled = false; btn.textContent = "Invia la richiesta"; }
-});
-$("#more").addEventListener("click", () => { f.reset(); $("#rif").value = REF; chips(); channel(); sync(); closeSheet(); toTop(); });
-
-/* ---------- video: caricati e riprodotti solo quando sono visibili ---------- */
-(function () {
-  const vids = $$("video[data-src]");
-  if (!("IntersectionObserver" in window)) { vids.forEach(v => { v.src = v.dataset.src; v.play().catch(() => {}); }); return; }
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    const v = e.target;
-    if (e.isIntersecting) { if (!v.src) { v.src = v.dataset.src; v.load(); } if (!reduce || v.id === "spotV") v.play().catch(() => {}); }
-    else v.pause();
-  }), { rootMargin: "200px 0px", threshold: .15 });
-  vids.forEach(v => io.observe(v));
-})();
-/* hero: carica solo il video adatto allo schermo (orizzontale o verticale) */
-(function () {
-  // PC: sfondo sfocato + montaggio nitido nella cornice; telefono: solo il montaggio verticale a tutta larghezza
-  const mq = matchMedia("(min-width: 760px)");
-  const pick = () => {
-    const on = mq.matches ? [".hero .v-h", ".hero-frame video"] : [".hero .v-v"];
-    const off = mq.matches ? [".hero .v-v"] : [".hero .v-h", ".hero-frame video"];
-    off.forEach(s => $(s).pause());
-    on.forEach(s => { const v = $(s); if (!v.src) v.src = v.dataset.hero; if (!reduce) v.play().catch(() => {}); });
-  };
-  pick(); mq.addEventListener ? mq.addEventListener("change", pick) : mq.addListener(pick);
-})();
-$("#snd").addEventListener("click", () => {
-  const v = $("#spotV"); v.muted = !v.muted;
-  if (!v.muted) { v.currentTime = 0; v.play().catch(() => {}); }
-  $("#snd").setAttribute("aria-pressed", String(!v.muted));
-  $("#sndT").textContent = v.muted ? "Attiva audio" : "Disattiva audio";
-  $("#sndW").setAttribute("d", v.muted ? "M17 9l4 6M21 9l-4 6" : "M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12");
-});
-
-/* ---------- nav, rivelazioni, pulsante fisso ---------- */
-(function () {
-  const nav = $("#nav"), st = $("#stick");
-  const prog = $("#prog"), navLinks = $$(".links a"), secs = navLinks.map(a => $(a.getAttribute("href")));
-  let ticking = false;
-  const onS = () => { if (ticking) return; ticking = true; requestAnimationFrame(() => {
-    nav.classList.toggle("solid", scrollY > 40);
-    const max = document.documentElement.scrollHeight - innerHeight; prog.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
-    let cur = -1; secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < innerHeight * 0.4) cur = i; });
-    navLinks.forEach((a, i) => a.classList.toggle("on", i === cur));
-    ticking = false; }); };
-  addEventListener("scroll", onS, { passive: true }); onS();
-  if (!("IntersectionObserver" in window)) { $$(".rv").forEach(x => x.classList.add("in")); return; }
-  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .12, rootMargin: "0px 0px -60px" });
-  $$(".rv").forEach((x, i) => { x.style.transitionDelay = (i % 5) * 80 + "ms"; io.observe(x); });
-  let a = false, b = false;
-  const u = () => { const on = a && !b; st.classList.toggle("show", on); st.setAttribute("aria-hidden", String(!on)); $("#open2").tabIndex = on ? 0 : -1; };
-  new IntersectionObserver(e => { a = !e[0].isIntersecting; u(); }, { threshold: .05 }).observe($(".hero"));
-  new IntersectionObserver(e => { b = e[0].isIntersecting; u(); }, { threshold: .2 }).observe($("#last"));
-})();
-
-if (WHATSAPP) { const wa = $("#waLink"); wa.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Ciao, ho inviato una richiesta per un'auto."); wa.hidden = false; }
-if (COMPANY) { const c = $("#company"); c.textContent = COMPANY; c.hidden = false; }
-chips(); channel(); sync();
-</script>
-<script>
-if ("serviceWorker" in navigator) {
-  let reloaded = false;
-  navigator.serviceWorker.register("sw.js").then(r => { r.update(); setInterval(() => r.update(), 60 * 60 * 1000); }).catch(() => {});
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (reloaded) return; reloaded = true; if (navigator.serviceWorker.controller) location.reload(); });
-}
-</script>
+<script src="js/app.js" defer></script>
 </body>
 </html>
