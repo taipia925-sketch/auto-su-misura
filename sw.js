@@ -1,5 +1,5 @@
 // Service worker: pagina e risorse sempre aggiornate dalla rete (network-first), copia locale per l'uso offline.
-const V = "asm-v5";
+const V = "asm-v6";
 const CORE = ["./", "./index.html", "./privacy.html", "./manifest.webmanifest", "./css/style.css", "./js/app.js",
   "./fonts/archivo-expanded-light.woff2", "./fonts/archivo-expanded-medium.woff2", "./fonts/inter-regular.woff2", "./fonts/inter-medium.woff2", "./fonts/inter-semibold.woff2",
   "./fonts/instrument-serif.woff2", "./fonts/instrument-serif-italic.woff2", "./icons/icon-192.png"];

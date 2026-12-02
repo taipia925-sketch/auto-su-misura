@@ -38,11 +38,12 @@ const FORMULE = [
 ];
 const TIPI = [
   { k: "Qualsiasi tipo", d: "Va bene qualsiasi carrozzeria", v: "c-suv" },
-  { k: "Compatta", d: "Agile in città, facile da parcheggiare", v: "c-compatta" },
-  { k: "SUV", d: "Seduta alta, spazio e versatilità", v: "c-suv" },
+  { k: "Utilitaria", d: "Agile in città, facile da parcheggiare", v: "c-utilitaria" },
   { k: "Berlina", d: "Comfort per i viaggi lunghi", v: "c-berlina" },
-  { k: "Sportiva", d: "Linea bassa e carattere", v: "c-sportiva" }
-];  // gli stessi 4 tipi dello spot (Compatta, SUV, Berlina, Sportiva) + "Qualsiasi"
+  { k: "SUV", d: "Seduta alta, spazio e versatilità", v: "c-suv" },
+  { k: "Sportiva", d: "Linea bassa e carattere", v: "c-sportiva" },
+  { k: "Monovolume", d: "Spazio per tutta la famiglia", v: "c-monovolume" }
+];  // gli stessi 5 gruppi dello spot (Utilitaria, Berlina, SUV, Sportiva, Monovolume) + "Qualsiasi"
 const MARCHE = ["Alfa Romeo", "Audi", "BMW", "BYD", "Citroën", "Cupra", "Dacia", "DS", "Fiat", "Ford", "Honda", "Hyundai", "Jeep", "Kia", "Lancia", "Land Rover", "Lexus", "Mazda", "Mercedes", "MG", "Mini", "Nissan", "Opel", "Peugeot", "Porsche", "Renault", "Seat", "Skoda", "Smart", "Suzuki", "Tesla", "Toyota", "Volkswagen", "Volvo"];
 const RATE = ["fino a 250 € al mese", "250–350 € al mese", "350–500 € al mese", "500–700 € al mese", "oltre 700 € al mese"];
 const TOT = ["fino a 10.000 €", "10.000–20.000 €", "20.000–30.000 €", "30.000–45.000 €", "oltre 45.000 €"];
@@ -157,7 +158,7 @@ $$(".cfg[data-pick]").forEach(b => b.addEventListener("click", () => pkOpen(b.da
 /* =====================================================================
    LE AUTO: esploratore selezionabile
    ===================================================================== */
-const order = [1, 2, 3, 4, 0];
+const order = [1, 2, 3, 4, 5, 0];
 $("#types").innerHTML = order.map((t, n) => {
   const it = TIPI[t], num = t === 0 ? "—" : String(n + 1).padStart(2, "0");
   return `<button type="button" class="type${t === 0 ? " any" : ""}" role="radio" aria-checked="false" data-t="${t}"><span class="type-n" aria-hidden="true">${num}</span><span><span class="type-t">${esc(it.k)}</span><span class="type-d">${esc(it.d)}</span></span><span class="type-c" aria-hidden="true"></span></button>`;
@@ -430,7 +431,7 @@ if ("IntersectionObserver" in window) {
 /* ---------- avvio ---------- */
 if (WHATSAPP) { const wa = $("#waLink"); wa.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Ciao, ho inviato una richiesta per un'auto."); wa.hidden = false; }
 if (COMPANY) { const c = $("#company"); c.textContent = COMPANY; c.hidden = false; }
-preview(2);
+preview(3);
 fxLayout(); sync(); channel();
 
 /* ---------- PWA: aggiornamento automatico ---------- */
