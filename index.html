@@ -94,8 +94,16 @@ img,video{display:block;max-width:100%}
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;overflow:hidden}
 .hero .bg{position:absolute;inset:0;z-index:-2}
 .hero video{width:100%;height:100%;object-fit:cover}
+.hero .v-h{object-position:right center}
 .hero .v-h{display:none}
-@media(min-aspect-ratio:1/1){.hero .v-h{display:block}.hero .v-v{display:none}}
+@media(min-width:760px){.hero .v-h{display:block}.hero .v-v{display:none}}
+.hero-frame{display:none}
+@media(min-width:760px){
+  .hero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,80px);align-items:center}
+  .hero-frame{display:block;width:clamp(210px,25vw,390px);aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--ink-2);box-shadow:0 0 0 1px rgba(226,194,122,.35),0 50px 90px -30px rgba(0,0,0,.85);animation:up 1.2s .3s var(--ease) backwards}
+  .hero-frame video{width:100%;height:100%;object-fit:cover}
+  .say{font-size:clamp(1.9rem,4.3vw,4.8rem)}
+}
 .hero .shade{position:absolute;inset:0;z-index:-1;background:
   linear-gradient(180deg,rgba(7,9,26,.55) 0%,rgba(7,9,26,0) 22%,rgba(7,9,26,0) 40%,rgba(7,9,26,.88) 78%,var(--ink) 100%),
   linear-gradient(90deg,rgba(7,9,26,.75) 0%,rgba(7,9,26,.2) 55%,rgba(7,9,26,0) 100%)}
@@ -221,7 +229,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--champ)}
 /* barra fissa mobile */
 .stick{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;transform:translateY(150%);transition:transform .5s var(--ease)}
 .stick.show{transform:none}
-.stick .btn{width:100%}
+.stick .btn{width:100%;min-height:52px;box-shadow:0 10px 30px -8px rgba(0,0,0,.6)}
+.stick::before{content:"";position:absolute;left:-16px;right:-16px;bottom:-30px;height:110px;background:linear-gradient(180deg,rgba(7,9,26,0),rgba(7,9,26,.85));z-index:-1;pointer-events:none}
 @media(min-width:900px){.stick{display:none}}
 
 /* ================= MENU DI SCELTA ================= */
@@ -326,7 +335,7 @@ html.lock{overflow:hidden}
   /* hero: auto visibile in alto, configuratore sotto */
   .hero{display:block;min-height:0;padding-bottom:28px}
   .hero .bg{position:relative;inset:auto;height:58svh;min-height:380px;z-index:0}
-  .hero .v-v{object-position:50% 86%}
+  .hero .v-v{object-position:50% 78%}
   .hero .shade{position:absolute;inset:0;height:58svh;min-height:380px;z-index:1;background:linear-gradient(180deg,rgba(7,9,26,.55) 0%,rgba(7,9,26,0) 22%,rgba(7,9,26,0) 55%,var(--ink) 100%)}
   .hero-in{position:relative;z-index:2;padding-top:0;margin-top:-118px;padding-bottom:0}
   .hero .eyebrow{margin-bottom:18px;font-size:.6rem;letter-spacing:.22em;white-space:nowrap}
@@ -359,7 +368,9 @@ html.lock{overflow:hidden}
   .way.open p{display:block;margin-top:14px;animation:up .5s var(--ease)}
   .way.open .pick{display:inline-flex;margin-top:8px}
   /* come funziona */
-  .how .media{aspect-ratio:16/11}
+  .how .media{aspect-ratio:4/5}
+  .how .media video{object-position:50% 30%}
+  .js .rv{transform:translateY(16px);transition-duration:.55s}
   .how li{padding:26px 0;grid-template-columns:54px 1fr}
   .how li::before{font-size:1.7rem}
   /* spot e finale */
@@ -425,6 +436,7 @@ html.lock{overflow:hidden}
         <div><b>03</b>Ricevi proposte scritte</div>
       </div>
     </div>
+    <div class="hero-frame" aria-hidden="true"><video muted loop playsinline preload="none" poster="media/hero-v.jpg" data-hero="media/hero-v.mp4"></video></div>
   </div>
 </header>
 
@@ -788,12 +800,13 @@ $("#more").addEventListener("click", () => { f.reset(); $("#rif").value = REF; c
 })();
 /* hero: carica solo il video adatto allo schermo (orizzontale o verticale) */
 (function () {
-  const mq = matchMedia("(min-aspect-ratio: 1/1)");
+  // PC: sfondo sfocato + montaggio nitido nella cornice; telefono: solo il montaggio verticale a tutta larghezza
+  const mq = matchMedia("(min-width: 760px)");
   const pick = () => {
-    const on = $(mq.matches ? ".hero .v-h" : ".hero .v-v"), off = $(mq.matches ? ".hero .v-v" : ".hero .v-h");
-    off.pause();
-    if (!on.src) on.src = on.dataset.hero;
-    if (!reduce) on.play().catch(() => {});
+    const on = mq.matches ? [".hero .v-h", ".hero-frame video"] : [".hero .v-v"];
+    const off = mq.matches ? [".hero .v-v"] : [".hero .v-h", ".hero-frame video"];
+    off.forEach(s => $(s).pause());
+    on.forEach(s => { const v = $(s); if (!v.src) v.src = v.dataset.hero; if (!reduce) v.play().catch(() => {}); });
   };
   pick(); mq.addEventListener ? mq.addEventListener("change", pick) : mq.addListener(pick);
 })();
