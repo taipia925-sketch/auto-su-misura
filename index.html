@@ -311,6 +311,67 @@ textarea.inp{padding:12px 2px;min-height:90px;resize:vertical}
 html.lock{overflow:hidden}
 [hidden]{display:none!important}
 
+/* ================= TELEFONO: layout dedicato ================= */
+.gal-bar{display:none}
+@media(max-width:759px){
+  :root{--gut:20px}
+  .sec{padding:76px 0}
+  .lead{color:#BDB9AF;font-size:1rem}
+  .h-l{font-size:clamp(1.9rem,9vw,2.6rem)}
+  /* nav: marchio leggibile, il pulsante lo porta la barra fissa */
+  .nav-in{height:64px}
+  .nav .btn{display:none}
+  .logo{font-size:.7rem;letter-spacing:.24em}
+  .logo span{display:inline}
+  /* hero: auto visibile in alto, configuratore sotto */
+  .hero{display:block;min-height:0;padding-bottom:28px}
+  .hero .bg{position:relative;inset:auto;height:58svh;min-height:380px;z-index:0}
+  .hero .v-v{object-position:50% 86%}
+  .hero .shade{position:absolute;inset:0;height:58svh;min-height:380px;z-index:1;background:linear-gradient(180deg,rgba(7,9,26,.55) 0%,rgba(7,9,26,0) 22%,rgba(7,9,26,0) 55%,var(--ink) 100%)}
+  .hero-in{position:relative;z-index:2;padding-top:0;margin-top:-118px;padding-bottom:0}
+  .hero .eyebrow{margin-bottom:18px;font-size:.6rem;letter-spacing:.22em;white-space:nowrap}
+  .hero .eyebrow::before{width:24px}
+  .say{display:grid;gap:8px;font-size:1rem;max-width:none}
+  .say .t{font:500 .62rem/1 var(--display);letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:10px 0 0 4px}
+  .say .t:first-child{margin-top:0}
+  .ch{display:flex;justify-content:space-between;align-items:center;width:100%;padding:16px 18px;border-radius:14px;font:300 clamp(.98rem,4.6vw,1.15rem)/1.2 var(--display);letter-spacing:0;white-space:nowrap;text-align:left;background:rgba(13,17,38,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(226,194,122,.35)}
+  .ch::before{display:none}
+  .ch svg{width:18px;height:18px;flex:none}
+  .ch:active{box-shadow:inset 0 0 0 1px var(--champ);background:rgba(20,25,51,.9)}
+  .hero-row{margin-top:22px;gap:16px}
+  .hero-row .btn{width:100%}
+  .promise{justify-content:center;width:100%;font-size:.82rem;gap:6px 16px}
+  .hint,.steps-bar{display:none}
+  /* galleria: scorrimento centrato, una scheda alla volta */
+  .gal{grid-auto-columns:74%;gap:12px;padding:0 13% 6px;scroll-padding:0 13%;scroll-snap-type:x mandatory}
+  .card{scroll-snap-align:center;border-radius:10px}
+  .card .cap{left:18px;bottom:20px}
+  .card h3{font-size:1.35rem}
+  .gal-bar{display:block;height:2px;background:var(--line);margin:20px auto 0;width:120px;border-radius:2px;overflow:hidden}
+  .gal-bar i{display:block;height:100%;width:20%;background:var(--champ);transition:transform .3s var(--ease)}
+  /* formule: a fisarmonica */
+  .way{grid-template-columns:auto 1fr auto;gap:0 14px;padding:22px 0;cursor:pointer;align-items:center}
+  .way .no{grid-row:1}
+  .way h3{font-size:1.25rem;grid-column:2}
+  .way::after{content:"";grid-column:3;grid-row:1;width:12px;height:12px;border-right:1.5px solid var(--champ);border-bottom:1.5px solid var(--champ);transform:rotate(45deg) translate(-3px,-3px);transition:transform .35s var(--ease)}
+  .way.open::after{transform:rotate(-135deg) translate(-3px,-3px)}
+  .way p,.way .pick{grid-column:1/-1;display:none}
+  .way.open p{display:block;margin-top:14px;animation:up .5s var(--ease)}
+  .way.open .pick{display:inline-flex;margin-top:8px}
+  /* come funziona */
+  .how .media{aspect-ratio:16/11}
+  .how li{padding:26px 0;grid-template-columns:54px 1fr}
+  .how li::before{font-size:1.7rem}
+  /* spot e finale */
+  .spot-g{gap:44px}
+  .phone{width:86%}
+  .big3 li{flex-direction:column;align-items:flex-start;gap:4px;padding:16px 0}
+  .big3 b{font-size:1.05rem}
+  .big3 span{font-size:.85rem;text-align:left}
+  .last{min-height:78svh}
+  .faq-g{gap:26px}
+  summary{padding:22px 44px 22px 0}
+}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
@@ -382,6 +443,7 @@ html.lock{overflow:hidden}
       <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-sportiva.jpg" data-src="media/c-sportiva.mp4"></video><div class="cap"><span class="n">04 / 05</span><h3>Sportiva</h3><p>Linea bassa, carattere.</p></div></article>
       <article class="card rv"><video muted loop playsinline preload="none" poster="media/c-premium.jpg" data-src="media/c-premium.mp4"></video><div class="cap"><span class="n">05 / 05</span><h3>Premium</h3><p>Materiali e dettagli di classe.</p></div></article>
     </div>
+    <div class="gal-bar" aria-hidden="true"><i id="galI"></i></div>
   </div>
 </section>
 
@@ -635,6 +697,25 @@ $("#wP").addEventListener("click", e => pkOpen("p", e.currentTarget));
 /* ---------- formule ---------- */
 function toTop() { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); }
 $$(".pick").forEach(b => b.addEventListener("click", () => { S.f = +b.dataset.f; sync(); toTop(); setTimeout(() => swap($("#wF")), reduce ? 0 : 500); }));
+
+/* ---------- telefono: formule a fisarmonica, indicatore della galleria ---------- */
+(function () {
+  const ways = $$(".way"), mob = matchMedia("(max-width:759px)");
+  ways.forEach((w, i) => {
+    if (i === 0) w.classList.add("open");
+    w.addEventListener("click", e => {
+      if (!mob.matches || e.target.closest(".pick")) return;
+      const was = w.classList.contains("open");
+      ways.forEach(x => x.classList.remove("open"));
+      if (!was) w.classList.add("open");
+    });
+  });
+  const gal = $("#gal"), bar = $("#galI");
+  gal.addEventListener("scroll", () => {
+    const max = gal.scrollWidth - gal.clientWidth; if (max <= 0) return;
+    bar.style.transform = `translateX(${(gal.scrollLeft / max) * 400}%)`;
+  }, { passive: true });
+})();
 
 /* ---------- dettagli facoltativi ---------- */
 function chips() {
